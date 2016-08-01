@@ -12,7 +12,7 @@ A simple build rule might look like this:
 ```lua
 rule "MyCustomRule"
   display "My custom compiler"
-  fileExtension ".xyz"
+  fileextension ".xyz"
 
   buildmessage 'Compiling %(Filename) with MyCustomCC'
   buildcommands 'MyCustomCC.exe -c "%(FullPath)" -o "%(IntDir)/%(Filename).obj"'
