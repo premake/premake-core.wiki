@@ -30,6 +30,7 @@ flags { "flag_list" }
 | NoPCH                 | Disable precompiled header support. If not specified, the toolset default behavior will be used. |
 | NoRuntimeChecks       | Disable Visual Studio's [default stack frame and uninitialized variable checks][2] on debug builds. |
 | OmitDefaultLibrary    | Omit the specification of a runtime library in object files.        |
+| RelativeLinks         | Forces the linker to use relative paths to libraries instead of absolute paths. |
 | ShadowedVariables     | Warn when a variable, type declaration, or function is shadowed.    |
 | StaticRuntime         | Perform a static link against the standard runtime libraries.       |
 | UndefinedIndentifiers | Warn if an undefined identifier is evaluated in an #if directive.   |
