@@ -22,6 +22,7 @@ Welcome to the **Premake 5  User Guide**!
 * [Build Settings](Build_Settings)
 * [Command Line Arguments](Command_Line_Arguments)
 * [Using Modules](Using-Modules)
+* [Tutorials](Tutorials)
 * [More Topics…](Topics)
 
 ## Extending Premake ##
