@@ -37,6 +37,44 @@ First and foremost, you should follow [this tutorial on how to get premake5](htt
 
 ## Adding some code
  You can add code to your projects before or after setting up your Premake files. We will add code beforehand so we can get an idea of what we want premake to do.
+### The library code
+ The library is just a simple wrapper around GLFWwindow. It hides the implementation of the window, so our other projects needn't know how window is implemented.
+
+**ExampleLib.hpp**
+```c++
+#ifndef EXAMPLE_LIB_HPP
+#define EXAMPLE_LIB_HPP 1
+
+#include <string>
+#include <memory>
+
+// Forward declare GLFWwindow to avoid including glfw3.h
+struct GLFWwindow;
+
+namespace ExLib
+{	
+	class Window
+	{
+	public:
+		Window(int width, int  height, const std::string& title);
+		~Window();
+
+		bool shouldClose() const noexcept;
+
+		void pollEvents() const noexcept;
+
+		void swapBuffers() const noexcept;
+
+		std::pair<int, int> getWindowSize() const noexcept;
+		
+	private:
+		GLFWwindow* wnd;
+	};
+}
+
+#endif
+```
+
 
 ## Workspace settings
 
