@@ -8,6 +8,6 @@ Here are some other ways you can help:
 
 * Review and fix [issues](https://github.com/premake/premake-core/issues)
 
-* Help create a New Contributor's Guide (like [this]((http://drupal.org/contribute) and [this](http://www.ogre3d.org/developers))
+* Help create a New Contributor's Guide (like [this](http://drupal.org/contribute) and [this](http://www.ogre3d.org/developers))
 
 If you are able help out, get in touch [over on the discussion forums](https://groups.google.com/forum/m/#!forum/premake-development)! And thanks!
