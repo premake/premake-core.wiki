@@ -1,5 +1,5 @@
-# Tutorial: Example workspace for a C++ OpenGL application
-This tutorial will show you how to create a simple Premake5 workspace, with a static library project, a windowed app (created with [GLFW](http://www.glfw.org/)) and a unit test project (written with [Catch](https://github.com/philsquared/Catch)).
+# Tutorial: Premake example with GLFW and OpenGL
+This tutorial will show you how to create a simple Premake5 workspace, with a **static library project**, a **windowed app** (created with [GLFW](http://www.glfw.org/)) and a **unit test project** (written with [Catch](https://github.com/philsquared/Catch)).
 
 ## Organizing the workspace
 The first thing we need to decide on is how we will structure our folders. We will use this folder structure for our simple example:
