@@ -8,7 +8,7 @@ If no value is set for a configuration, the toolset's default warning level will
 
 ### Parameters ###
 
-`value` specifies the desired level of optimization:
+`value` specifies the desired level of warning:
 
 | Value       | Description                                            |
 |-------------|--------------------------------------------------------|
