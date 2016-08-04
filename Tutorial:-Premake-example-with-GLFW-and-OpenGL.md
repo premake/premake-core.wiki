@@ -1,6 +1,12 @@
 # Tutorial: Premake example with GLFW and OpenGL
 This tutorial will show you how to create a simple Premake5 workspace, with a **static library project**, a **windowed app** (created with [GLFW](http://www.glfw.org/)) and a **unit test project** (written with [Catch](https://github.com/philsquared/Catch)).
 
+## Requirements
+* Premake5
+* A text editor
+* A C++11 compiler. The example code uses C++11 to shorten the code
+* A OpenGL 1.1 compatible Graphics Card - any graphics card created since 1991
+
 ## Organizing the workspace
 The first thing we need to decide on is how we will structure our folders. We will use this folder structure for our simple example:
 
@@ -129,6 +135,7 @@ The application includes the lib to be able to open a window and just draws a wh
 #include <ExampleLib.hpp>
 
 #if defined _WIN32
+        // OpenGL on Windows needs Windows.h
 	#include <Windows.h>
 #endif
 
@@ -162,7 +169,6 @@ This test just checks if the created window has the same size as the requested s
 
 ```c++
 #define CATCH_CONFIG_MAIN
-#define CATCH_CPP11_OR_GREATER
 #include <Catch.hpp>
 
 #include <ExampleLib.hpp>
@@ -191,47 +197,57 @@ workspace "Hello Premake"
 	-- We set the location of the files Premake will generate
 	location "Generated"
 	
+	-- We indicate that all the projects are C++ only
+	language "C++"
+	
+	-- We will compile for x86_64. You can change this to x86 for 32 bit builds.
+	architecture "x86_64"
+	
 	-- Configurations are often used to store some compiler / linker settings together.
     -- The Debug configuration will be used by us while debugging.
     -- The optimized Release configuration will be used when shipping the app.
 	configurations { "Debug", "Release" }
 	
-	-- We will compile for x86_64. You can change this to x86 for 32 bit builds.
-	architecture "x86_64"
+	-- We use filters to set options, a new feature of Premake5.
 	
+	-- We now only set settings for the Debug configuration
 	filter { "configurations:Debug" }
 		-- We want debug symbols in our debug config
 		flags { "Symbols" }
 	
+	-- We now only set settings for Release
 	filter { "configurations:Release" }
 		-- Release should be optimized
 		optimize "On"
 	
-	-- We indicate that all the projects are C++ only
-	language "C++"
+	-- Reset the filter for other settings
+	filter { }
+	
+	-- Here we use some "tokens" (the things between %{ ... }). They will be replaced by Premake
+	-- automatically when configuring the projects.
+	-- * %{prj.name} will be replaced by "ExampleLib" / "App" / "UnitTests"
+	--  * %{cfg.longname} will be replaced by "Debug" or "Release" depending on the configuration
+	-- The path is relative to *this* folder
+	targetdir ("Build/Bin/%{prj.name}/%{cfg.longname}")
+	objdir ("Build/Obj/%{prj.name}/%{cfg.longname}")
 ```
 
-### Some functions
- We declare some functions before we start declaring the projects. It's a good idea to use functions to
-avoid repeating yourself. It's also easier to change some settings in a function than to change them in every single file.
+### GLFW functions
+ We will add some functions for GLFW. If we ever move GLFW to another folder, we only have to change these functions, and nothing else.
 ```lua
--- We will use this function in our projects to have a centralized Build/ folder.
--- All paths are relative to *this* file.
-function setOutputDirectory()
-	-- This is a variable visible only in this function
-	local projName = "%{prj.name}"
-	
-	-- Note: we used the token {cfg.configuration}, which will be replaced
-	-- by Debug or Release depending on the configuration
-	targetdir ("Build/Bin/" .. projName .. "/{cfg.configuration}")
-	objdir ("Build/Obj/" .. projName .. "/{cfg.configuration}")
-end
-	
--- This function is used by projects to include and link against GLFW
-function useGLFW()
+-- This function includes GLFW's header files
+function includeGLFW()
 	includedirs "Libraries/GLFW/Include"
+end	
+
+-- This function links statically against GLFW
+function linkGLFW()
 	libdirs "Libraries/GLFW/Lib"
-	links "glfw3"
+	
+	-- Our static lib should not link against GLFW
+	filter "kind:not StaticLib"
+		links "glfw3"
+	filter {}
 end
 ```
 
@@ -242,16 +258,28 @@ project "ExampleLib"
 	-- kind is used to indicate the type of this project.
 	kind "StaticLib"
 	
-	-- We specify where are the source files.
+	-- We specify where the source files are.
 	-- It would be better to separate header files in a folder and sources
 	-- in another, but for our simple project we will put everything in the same place.
 	-- Note: ** means recurse in subdirectories, so it will get all the files in ExampleLib/
 	files "Projects/ExampleLib/**"
 	
-	-- We need GLFW, so we include and link against it
-	useGLFW()
+	-- We need GLFW, so we include it
+	includeGLFW()
+```
+ We also add an utility function, to make it easier to use this library
+```lua
+function useExampleLib()
+	-- The library's public headers
+	includedirs "Projects/ExampleLib"
 	
-	setOutputDirectory()
+	-- We link against a library that's in the same workspace, so we can just
+	-- use the project name - premake is really smart and will handle everything for us.
+	links "ExampleLib"
+	
+	-- Users of ExampleLib need to link GLFW
+	linkGLFW()
+end
 ```
 ### The application
 ```lua
@@ -259,19 +287,11 @@ project "ExampleLib"
 project "App"
 	kind "WindowedApp"
 	files "Projects/App/**"
-	
-	-- We add a dependency. This means ExampleLib will be built before App.
-	dependson "ExampleLib"
+
 	-- We also need the headers
 	includedirs "Projects/ExampleLib"
 	
-	-- We link against a library that's in the same workspace, so we can just
-	-- use the project name - premake is really smart and will handle everything for us.
-	
-	links "ExampleLib"
-	
-	-- We also link against glfw3 because we have a static library.
-	useGLFW()
+	useExampleLib()
 	
 	-- Now we need to add the OpenGL system libraries
 	
@@ -280,28 +300,26 @@ project "App"
 		
 	filter { "system:not windows" }
 		links { "GL" }
-		
-	-- We disable filters to be able to set the project's global configuration
-	filter { }
-		
-	setOutputDirectory()
 ```
 ### The tests
 ```lua
+-- We will use this function to include Catch
+function includeCatch()
+	-- Catch is header-only, we need just the Catch.hpp header
+	includedirs "Libraries/Catch/Include"
+	
+	-- We can also configure Catch through defines
+	defines "CATCH_CPP11_OR_GREATER"
+end
+
 project "UnitTests"
-	-- Catch displays information in the console
+	-- Catch prints information to the console
 	kind "ConsoleApp"
 	
 	files "Projects/UnitTests/**"
-
-	dependson "ExampleLib"
-	links { "ExampleLib", "glfw3" }
 	
-	includedirs { "Libraries/Catch/Include", "Projects/ExampleLib/" }
-	
-	useGLFW()
-	
-	setOutputDirectory()
+	includeCatch()
+	useExampleLib()
 ```
 
 ## Other things you can do
