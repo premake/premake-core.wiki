@@ -322,6 +322,9 @@ project "UnitTests"
 	useExampleLib()
 ```
 
+## Generating the files and building
+ You can read [this tutorial](https://github.com/premake/premake-core/wiki/Your-First-Script) on how to generate the project files. They will be placed in the Generated/ folder. You should then follow your platform's instructions for building (on Windows: open the .sln files and use Build Solution, on other platforms, just use `make` or equivalent).
+
 ## Other things you can do
  Here are some other suggestions you can add to the example project. You could also consider them "exercises":
 * We currently store all our libraries in Libraries/. If we want to use different libraries for different Operating Systems, we should have subfolders in libraries: Libraries/Windows, Libraries/Linux etc.
