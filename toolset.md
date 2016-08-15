@@ -10,7 +10,7 @@ If no toolset is specified for a configuration, the system or IDE default will b
 
 `identifier` is a string identifier for the toolset. Premake includes the following toolsets by default; others may be added by third-party modules:
 
-|            |                                                |
+| **Toolset identifier**   |  **Description**                 |
 |------------|------------------------------------------------|
 | `clang`    | [Clang](http://clang.llvm.org)                 |
 | `dotnet`   | The system's default C# compiler               |
@@ -34,4 +34,9 @@ Specify version 110 of the Windows platform toolset.
 ```lua
 toolset "msc-110" -- or...
 toolset "v100"    -- for those more familiar with Visual Studio's way
+```
+
+Use [Clang/C2](http://llvm.org/builds/) with Visual Studio
+```lua
+toolset "msc-llvm-vs2014"
 ```
