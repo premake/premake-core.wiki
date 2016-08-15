@@ -40,3 +40,8 @@ Use [Clang/C2](http://llvm.org/builds/) with Visual Studio
 ```lua
 toolset "msc-llvm-vs2014"
 ```
+
+Use the toolset for Windows XP
+```lua
+toolset "v140_xp"
+```
