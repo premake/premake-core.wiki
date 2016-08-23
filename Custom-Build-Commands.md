@@ -61,4 +61,4 @@ Custom build commands currently have a few shortcomings. Help fixing these issue
 
 ## Custom Rules ##
 
-The [custom rules feature](Custom_Rules) is similar to custom build commands. It allows you describe how to build a particular kind of file, but in a more generic way, and with variables that can be set in your project script. [Learn more about custom rules here](Custom_Rules).
+The [custom rules feature](Custom-Rules) is similar to custom build commands. It allows you describe how to build a particular kind of file, but in a more generic way, and with variables that can be set in your project script. [Learn more about custom rules here](Custom-Rules).
