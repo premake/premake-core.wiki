@@ -20,3 +20,13 @@ local options = {
 }
 http.post("http://null.com", "data", options)
 ```
+
+### Availability ###
+
+Premake 5.0 or later.
+
+### See Also ###
+
+* [http.get](http.get)
+* [http.post](http.post)
+* [http.download](http.download)
