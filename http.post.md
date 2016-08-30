@@ -7,7 +7,9 @@ http.post(url, data, { options })
 ### Parameters ###
 
 `url` is the URL to POST to.
+
 `data` is a string containing the data to post.
+
 `options` is a [table of options](http-options-table) used for this HTTP request. 
 
 ### Return Values ###
