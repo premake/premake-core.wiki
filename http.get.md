@@ -74,3 +74,4 @@ Premake 5.0 or later.
 ### See Also ###
 
 * [http.download](http.download)
+* [http.post](http.post)
