@@ -7,3 +7,16 @@
  * `timeoutms` is the timeout in milliseconds.
  * `sslverifyhost` Verify the host name in the SSL certificate. See [CURLOPT_SSL_VERIFYHOST](https://curl.haxx.se/libcurl/c/CURLOPT_SSL_VERIFYHOST.html)
  * `sslverifypeer` Verify the SSL certificate. See [CURLOPT_SSL_VERIFYPEER](https://curl.haxx.se/libcurl/c/CURLOPT_SSL_VERIFYPEER.html)
+
+
+### Examples ###
+
+```lua
+local options = {
+    timeoutms = 2500,
+    sslverifypeer = 0,
+    username = "premake",
+    password = "hunter2",
+}
+http.post("http://null.com", "data", options)
+```
