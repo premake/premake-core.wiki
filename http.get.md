@@ -7,7 +7,8 @@ http.get(url, { options })
 ### Parameters ###
 
 `url` is the URL to be downloaded. 
-`options` is a (table of options)[http-options-table] used for this HTTP request. 
+
+`options` is a [table of options](http-options-table) used for this HTTP request. 
 
 ### Return Values ###
 
