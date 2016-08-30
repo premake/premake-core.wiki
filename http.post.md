@@ -1,4 +1,4 @@
-Perforce a HTTP POST request to the specified URL.
+Perform a HTTP POST request to the specified URL.
 
 ```lua
 http.post(url, data, { options })
