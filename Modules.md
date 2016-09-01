@@ -31,3 +31,4 @@ These add-on modules are available from other developers; follow the links for m
 * [Pkgconfig](https://github.com/tarruda/premake-pkgconfig) : Pure lua implementation of pkgconfig for premake
 * [Pkgconfig](https://github.com/Geequlim/premake-modules/tree/master/pkgconfig) : pkg-config loader for premake
 * [Export](https://github.com/Meoo/premake-export) : premake usage/export module.
+* [Raw](https://github.com/premake/premake-raw) : Generate raw representation of Premake structures
