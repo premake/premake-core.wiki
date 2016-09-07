@@ -93,7 +93,6 @@
 * [table.insertafter](table.insertafter)
 * [table.insertflat](table.insertflat)
 * [table.isempty](table.isempty)
-* [table.isempty](table.isempty)
 * [table.join](table.join)
 * [table.keys](table.keys)
 * [table.merge](table.merge)
