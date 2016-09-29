@@ -5,7 +5,7 @@
 
 If you don't have Premake already, see [Getting Premake](Getting-Premake) to learn how.
 
-Premake is a small (around 200K) command line executable, delivered as a single file. Just unpack the download and place the executable on your system search path, or anywhere else convenient.
+Premake is a small command line executable, delivered as a single file. Just unpack the download and place the executable on your system search path, or anywhere else convenient.
 
 
 ### Using Premake to Generate Project Files ###
