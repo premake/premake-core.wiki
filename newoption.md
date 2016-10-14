@@ -14,6 +14,7 @@ newoption { description }
 | description | A short description of the option, to be displayed in the help text. |
 | value       | Optional. If the option needs a value, provides a hint to the user what type of data is expected. |
 | allowed     | Optional. A list of key-value pairs listing the allowed values for the option. |
+| default     | Optional. Sets the default for this option if not specified on the commandline. |
 
 
 ### Availability ###
@@ -30,6 +31,7 @@ newoption {
    trigger     = "gfxapi",
    value       = "API",
    description = "Choose a particular 3D API for rendering",
+   default     = "opengl",
    allowed = {
       { "opengl",    "OpenGL" },
       { "direct3d",  "Direct3D (Windows only)" },
