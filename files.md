@@ -38,10 +38,10 @@ Add files for specific systems; might not work with all exporters.
 
 ```lua
 filter "system:Windows"
-  files { "src/windows/*.h", src/windows/*.cpp" }
+  files { "src/windows/*.h", "src/windows/*.cpp" }
 
 filter "system:MacOSX"
-  files { "src/mac/*.h", src/mac/*.cpp" }
+  files { "src/mac/*.h", "src/mac/*.cpp" }
 ```
 
 
