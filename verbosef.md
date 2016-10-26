@@ -6,8 +6,7 @@
 
 The **verbosef** performs **printf**, printing a formatted string, but only when the **verbose** flag was set (ex. in the command line).
 
-```
-#!lua
+```lua
 verbosef("format", ...)
 ```
 
