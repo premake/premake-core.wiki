@@ -4,12 +4,12 @@ Sets the name of a generated workspace, project, or rules file. Use it in conjun
 filename ("name")
 ```
 
-By default, generated workspace, project, and rule files use their name the as the name of the generated file. The `filename` function allows you to change this.
+By default, generated workspace, project, and rule files use their name as the name of the generated file. The `filename` function allows you to change this.
 
 
 ### Parameters ###
 
-`name` is the desired file name for the generated workspace or project file.
+`name` is the desired file name for the generated workspace or project file. Do not specify the file extension, Premake would automatically add the correct extension for the file onto the end.
 
 
 ### Applies To ###
