@@ -58,6 +58,7 @@ project "MyProject"
 
 * [Custom Build Commands](Custom_Build_Commands)
 * [Makefile Projects](Makefile_Projects)
+* [buildinputs](buildinputs)
 * [buildmessage](buildmessage)
 * [buildoutputs](buildoutputs)
 * [cleancommands](cleancommands)
