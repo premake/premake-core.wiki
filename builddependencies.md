@@ -21,5 +21,5 @@ Premake 5.0 or later.
 
 ### See Also ###
 
-* [Custom Rules](Custom_Rules)
+* [Custom Rules](Custom-Rules)
 * [rules](rules)
