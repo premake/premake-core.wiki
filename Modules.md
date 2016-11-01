@@ -32,3 +32,4 @@ These add-on modules are available from other developers; follow the links for m
 * [Pkgconfig](https://github.com/Geequlim/premake-modules/tree/master/pkgconfig) : pkg-config loader for premake
 * [Export](https://github.com/Meoo/premake-export) : premake usage/export module.
 * [Raw](https://github.com/premake/premake-raw) : Generate raw representation of Premake structures
+* [WIX](https://github.com/mikisch81/premake-wix) : Premake extension to support WIX project files on Visual Studio
