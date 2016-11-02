@@ -30,6 +30,7 @@ These add-on modules are available from other developers; follow the links for m
 * [Qt](https://github.com/dcourtois/premake-qt) : [Qt](https://www.qt.io) support
 * [Raw](https://github.com/premake/premake-raw) : Generate raw representation of Premake structures
 * [SlickEdit](https://github.com/TurkeyMan/premake-slickedit) : [SlickEdit](http://www.slickedit.com) support 
+* [VSLinux](https://github.com/LORgames/premake-vslinux) : [VSLinux](https://visualstudiogallery.msdn.microsoft.com/725025cf-7067-45c2-8d01-1e0fd359ae6e) support
 * [VS-Tool](https://github.com/TurkeyMan/premake-vstool) : GCC and Clang toolset Visual Studio support via [vs-tool](https://github.com/juj/vs-tool)
 * [WinRT](https://github.com/LORgames/premake-winrt) : Windows Runtime support
 * [WIX](https://github.com/mikisch81/premake-wix) : Premake extension to support WIX project files on Visual Studio
