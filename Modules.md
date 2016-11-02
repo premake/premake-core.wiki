@@ -18,18 +18,18 @@ These add-on modules are available from other developers; follow the links for m
 * [CompilationUnit](https://github.com/dcourtois/premake-compilationunit) : [Single compilation unit](https://en.wikipedia.org/wiki/Single_Compilation_Unit) support
 * [Eclipse](https://github.com/premake/premake-eclipse) : [Eclipse](http://www.eclipse.org) support.
 * [Emscripten](https://github.com/TurkeyMan/premake-emscripten) : [Emscripten](http://kripken.github.io/emscripten-site/) support
+* [Export](https://github.com/Meoo/premake-export) : premake usage/export module.
+* [Generate compile_commands.json](https://github.com/tarruda/premake-export-compile-commands) : Export clang compilation database
 * [GitHub Packages](https://github.com/mversluys/premake-ghp) : Consume libraries directly from GitHub releases
 * [NaCL](https://github.com/TurkeyMan/premake-nacl) : [Google Native Client](https://developer.chrome.com/native-client) support
 * [NetBeans](https://github.com/TurkeyMan/premake-netbeans) : [NetBeans](https://netbeans.org) support
 * [Ninja](https://github.com/jimon/premake-ninja) : [Ninja](https://github.com/martine/ninja) support
+* [Pkgconfig](https://github.com/tarruda/premake-pkgconfig) : Pure lua implementation of pkgconfig for premake
+* [Pkgconfig](https://github.com/Geequlim/premake-modules/tree/master/pkgconfig) : pkg-config loader for premake
+* [Platform test](https://github.com/tarruda/premake-platform-test) : Perform platform checks in your premake configuration.
 * [Qt](https://github.com/dcourtois/premake-qt) : [Qt](https://www.qt.io) support
+* [Raw](https://github.com/premake/premake-raw) : Generate raw representation of Premake structures
 * [SlickEdit](https://github.com/TurkeyMan/premake-slickedit) : [SlickEdit](http://www.slickedit.com) support 
 * [VS-Tool](https://github.com/TurkeyMan/premake-vstool) : GCC and Clang toolset Visual Studio support via [vs-tool](https://github.com/juj/vs-tool)
 * [WinRT](https://github.com/LORgames/premake-winrt) : Windows Runtime support
-* [Generate compile_commands.json](https://github.com/tarruda/premake-export-compile-commands) : Export clang compilation database
-* [Platform test](https://github.com/tarruda/premake-platform-test) : Perform platform checks in your premake configuration.
-* [Pkgconfig](https://github.com/tarruda/premake-pkgconfig) : Pure lua implementation of pkgconfig for premake
-* [Pkgconfig](https://github.com/Geequlim/premake-modules/tree/master/pkgconfig) : pkg-config loader for premake
-* [Export](https://github.com/Meoo/premake-export) : premake usage/export module.
-* [Raw](https://github.com/premake/premake-raw) : Generate raw representation of Premake structures
 * [WIX](https://github.com/mikisch81/premake-wix) : Premake extension to support WIX project files on Visual Studio
