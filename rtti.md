@@ -10,7 +10,7 @@ rtti ("value")
 
 |         |                                                   |
 |---------|---------------------------------------------------|
-| Default | Use the toolset's default setting for exceptions. |
+| Default | Use the toolset's default setting for run-time type information. |
 | On      | Turn on RTTI.                                     |
 | Off     | Turn off RTTI.                                    |
 
