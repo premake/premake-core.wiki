@@ -33,7 +33,7 @@ flags { "flag_list" }
 | RelativeLinks         | Forces the linker to use relative paths to libraries instead of absolute paths. |
 | ShadowedVariables     | Warn when a variable, type declaration, or function is shadowed.    |
 | StaticRuntime         | Perform a static link against the standard runtime libraries.       |
-| UndefinedIndentifiers | Warn if an undefined identifier is evaluated in an #if directive.   |
+| UndefinedIdentifiers | Warn if an undefined identifier is evaluated in an #if directive.   |
 | WinMain               | Use `WinMain()` as entry point for Windows applications, rather than the default `main()`. |
 | WPF                   | Mark the project as using Windows Presentation Framework, rather than WinForms. |
 | C++11                 | Pass the c++11 flag to the gcc/clang compilers (msvc ignores this currently) |
