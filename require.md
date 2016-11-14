@@ -6,9 +6,6 @@ require ("modname", "versions")
 
 Premake will use its [extended set of module locations](Locating-Scripts) when locating the requested module.
 
-**This is a work in progress, and has not yet been implemented.**
-
-
 ### Parameters ###
 
 `modname` is the name of the module to be loaded. See [Locating Scripts](Locating-Scripts) for more information about how Premake modules are located.
