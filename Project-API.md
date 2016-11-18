@@ -94,6 +94,7 @@
 | [location](location)                           | Specifies the directory for the generated workspace/project file |
 | [makesettings](makesettings)                   |  |
 | [namespace](namespace)                         |  |
+| [nuget](nuget)                                 |  |
 | [nativewchar](nativewchar)                     |  |
 | [objdir](objdir)                               | Output dir for object/intermediate files |
 | [optimize](optimize)                           | Optimization level |
