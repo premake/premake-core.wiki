@@ -87,6 +87,7 @@
 * [namespace](namespace) (new)
 * [nativewchar](nativewchar) (new, replaces flag `NativeWChar`)
 * [newaction](newaction) (modified)
+* [nuget](nuget) (new)
 * [objdir](objdir) (modified)
 * [optimize](optimize) (new, replaces flags `OptimizeSize` and `OptimizeSpeed`)
 * [pic](pic) (new)
