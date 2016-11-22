@@ -87,6 +87,7 @@
 | [kind](kind)                                   |  |
 | [language](language)                           |  |
 | [libdirs](libdirs)                             |  |
+| [linkbuildoutputs](linkbuildoutputs)           |  |
 | [linkoptions](linkoptions)                     | Additional linker options (passed directly to linker) |
 | [links](links)                                 |  |
 | [linkgroups](linkgroups)                       | Turn on/off linkgroups for gcc/clang |
