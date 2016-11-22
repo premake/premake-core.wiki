@@ -35,13 +35,13 @@ Everyone who said "we need more releases" please step forward.
 
 * Integrate the existing module into core *(I would love to find a way to register the Xcode action at startup, and only load the scripts if they are actually needed. That would allow us to add lots of modules without increasing the startup time.)*
 * Modernize the code *(see the Visual Studio exporters for examples)*
-* Implement [missing features](Feature_Matrix)
+* Implement [missing features](Feature-Matrix)
 
 
 ## Improve Makefiles ##
 
 * Modernize the code *(see the Visual Studio exporters for examples)*
-* Implement [missing features](Feature_Matrix)
+* Implement [missing features](Feature-Matrix)
 
 
 ## Develop Modules ##
