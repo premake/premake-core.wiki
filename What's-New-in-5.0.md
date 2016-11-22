@@ -80,6 +80,7 @@
 * [icon](icon) (new)
 * [inlining](inlining) (new)
 * [kind](kind) (Makefile, None)
+* [linkbuildoutputs](linkbuildoutputs) (new)
 * [links](links)
 * [language](language) (new values)
 * [locale](locale) (new)
