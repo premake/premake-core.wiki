@@ -20,7 +20,7 @@ Paths should always use the forward slash **/** as a separator; Premake will tra
 
 ### Excluding Files ###
 
-Sometimes you want most, but not all, of the files in a directory. In that case, use the [removefiles()](Removing_Values) function to mask out those few exceptions.
+Sometimes you want most, but not all, of the files in a directory. In that case, use the [removefiles()](Removing-Values) function to mask out those few exceptions.
 
 ```lua
 files { "*.c" }
