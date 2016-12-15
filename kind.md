@@ -25,7 +25,7 @@ Project configurations.
 
 ### Availability ###
 
-The **Makefile, Utility, ** and **None** kinds are only available in Premake 5.0 and later, and are currently only supported for Visual Studio.
+The **Makefile**, **Utility**,  and **None** kinds are only available in Premake 5.0 and later, and are currently only supported for Visual Studio.
 
 ### Examples ###
 
