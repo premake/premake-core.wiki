@@ -74,6 +74,12 @@ To complete the example, let's replace our failing test with one which actually 
     end
 ```
 
+And give it a go:
+
+    $ premake5 self-test
+    Running action 'self-test'...
+    1 tests passed, 0 failed in 0.00 seconds
+
 ## Next steps?
 
 The `tests` folder in the Premake source code contains over 1,000 tests which you can use as examples. The ones in [`tests/actions/vstudio/vc2010`](https://github.com/premake/premake-core/tree/master/tests/actions/vstudio/vc2010) tend to be the most frequently updated and maintained, and generally make the best examples.
