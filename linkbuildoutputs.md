@@ -1,4 +1,4 @@
-Turns on/off the automatic linking of `.obj` files that are outputted by custom build commands. The default behaviour is to link `.obj` files when they are outputted by custom build commands.
+Turns on/off the automatic linking of `.obj` files that are output by custom build commands. The default behaviour is to link `.obj` files when they are output by custom build commands.
 
 ```lua
 linkbuildoutputs "value"
