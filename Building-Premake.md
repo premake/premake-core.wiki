@@ -13,8 +13,6 @@ If you are planning to make changes or contribute to Premake, working directly a
 
 Once the core source code has been cloned, you can bootstrap your first Premake executable:
 
-    $ git submodule init
-    $ git submodule update
     $ nmake -f Bootstrap.mak windows   # for Windows
     $ make -f Bootstrap.mak osx       # for Mac OS X
     $ make -f Bootstrap.mak linux     # Linux and similar Posix systems
