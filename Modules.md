@@ -4,7 +4,6 @@ These modules are shipped as part of Premake, and may be used out of the box wit
 
 * [CodeLite](https://github.com/premake/premake-codelite) : [CodeLite](http://www.codelite.org) support
 * [D](https://github.com/premake/premake-dlang) : [D](http://dlang.org) programming language support
-* [MonoDevelop](https://github.com/premake/premake-monodevelop) : [MonoDevelop](http://www.monodevelop.com) support
 * [XCode](https://github.com/premake/premake-xcode) : XCode support
 
 ## Third-Party Modules ##
