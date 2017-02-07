@@ -1,4 +1,4 @@
-Welcome to the **Premake 5  User Guide**!
+Welcome to the **Premake 5  User Guide** !
 
 ## Getting Started ##
 
