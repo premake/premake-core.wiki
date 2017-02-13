@@ -25,9 +25,8 @@ Premake defines the following list of actions out of the box; projects may also 
 | vs2008      | Generate Visual Studio 2008 project files         |
 | vs2005      | Generate Visual Studio 2005 project files         |
 | gmake       | Generate GNU Makefiles (including [Cygwin][1] and [MinGW][2]) |
-| xcode       | XCode projects (built-in [extension](https://github.com/premake/premake-xcode)) |
-| monodevelop | MonoDevelop/Xamarin projects (built-in [extension](https://github.com/premake/premake-monodevelop)) |
-| codelite    | CodeLite projects (built-in [extension](https://github.com/premake/premake-codelite)) |
+| xcode4      | XCode projects (built-in [extension](https://github.com/premake/premake-core/tree/master/modules/xcode)) |
+| codelite    | CodeLite projects (built-in [extension](https://github.com/premake/premake-core/tree/master/modules/codelite)) |
 
 (Premake4 supported some additional actions that haven't yet been ported to this new version; see the [Available Feature Matrix](Feature-Matrix) for the whole list.)
 
