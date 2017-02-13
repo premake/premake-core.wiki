@@ -58,8 +58,10 @@ The current development version of Premake 5.0 can generate C, C++, or C# projec
 
 * Microsft Visual Studio 2008-2015
 * GNU Make, including Cygwin and MinGW
+* Xcode
+* Codelite
 
-Previous version of Premake also supported exporting for Xcode, MonoDevelop, Code::Blocks, and CodeLite. We are in the process of bringing these exporters back online for the final release.
+Previous version of Premake also supported exporting for MonoDevelop and Code::Blocks. We are in the process of bringing these exporters back online for the final release.
 
 Premake 5.0 generated projects can support:
 
