@@ -18,6 +18,7 @@ Premake defines the following list of actions out of the box; projects may also 
 
 | Action      | Description                                       |
 |-------------|---------------------------------------------------|
+| vs2017      | Generate Visual Studio 2017 project files         |
 | vs2015      | Generate Visual Studio 2015 project files         |
 | vs2013      | Generate Visual Studio 2013 project files         |
 | vs2012      | Generate Visual Studio 2012 project files         |
