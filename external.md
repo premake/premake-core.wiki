@@ -1,0 +1,1 @@
+See [externalproject](https://github.com/premake/premake-core/wiki/externalproject).
