@@ -18,7 +18,7 @@ Premake 5.0 or later.
 
 ### Examples ###
 
-Use [per-file custom build commands](Custom_Build_Commands) to compile all Lua files in a project to C:
+Use [per-file custom build commands](Custom-Build-Commands) to compile all Lua files in a project to C:
 
 ```lua
 filter 'files:**.lua'
@@ -56,7 +56,7 @@ project "MyProject"
 
 ## See Also ##
 
-* [Custom Build Commands](Custom_Build_Commands)
+* [Custom Build Commands](Custom-Build-Commands)
 * [Makefile Projects](Makefile_Projects)
 * [buildinputs](buildinputs)
 * [buildmessage](buildmessage)
