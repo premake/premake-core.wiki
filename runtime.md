@@ -24,6 +24,6 @@ Force selection of a release runtime.
 
 ```lua
 filter { "configurations:Debug" }
-   flags { "Symbols" }
+   symbols "On"
    runtime "Release"
 ```
