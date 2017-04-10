@@ -70,6 +70,7 @@
 * [string.capitalized](string.capitalized)
 * [string.contains](string.contains)
 * [string.endswith](string.endswith)
+* [string.escapepattern](string.escapepattern)
 * [string.explode](string.explode)
 * [string.findlast](string.findlast)
 * [string.hash](string.hash)
