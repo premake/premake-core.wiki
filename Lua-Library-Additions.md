@@ -9,6 +9,12 @@
 
 ---
 
+* [http.download](http.download)
+* [http.get](http.get)
+* [http.post](http.post)
+
+---
+
 * [io.utf8](io.utf8)
 
 ---
