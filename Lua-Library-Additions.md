@@ -19,6 +19,11 @@
 
 ---
 
+* [json.decode](json.decode)
+* [json.encode](json.encode)
+
+---
+
 * [os.chdir](os.chdir)
 * [os.chmod](os.chmod)
 * [os.copyfile](os.copyfile)
