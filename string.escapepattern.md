@@ -1,4 +1,4 @@
-Escapes the string for use in Lua patterns. Escapes the following characters: `( ) . % + - * ? [ ] ^ $`
+Escapes the string for use in Lua patterns. Escapes the following characters `( ) . % + - * ? [ ] ^ $` with `%`.
 
 ```lua
 escaped = string.escapepattern("s")
