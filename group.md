@@ -50,3 +50,16 @@ group ""
 
    project "TestHarness"
 ```
+
+The group value is latched the first time a project is declared but it can be overriden later:
+
+```lua
+local prj = project "Tests1"
+prj.group = "NotActuallyATest"
+```
+
+or
+
+```lua
+project("Tests1").group = "NotActuallyATest"
+```
