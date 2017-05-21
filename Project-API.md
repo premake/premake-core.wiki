@@ -7,10 +7,11 @@
 | [_MAIN_SCRIPT](_MAIN_SCRIPT)                   |  |
 | [_MAIN_SCRIPT_DIR](_MAIN_SCRIPT_DIR)           |  |
 | [_OPTIONS](_OPTIONS)                           |  |
-| [_OS](_OS)                                     | The currently targeted operating system |
+| [_OS](_OS)                                     | The currently targeted operating system (deprecated, use [_TARGET_OS](_TARGET_OS) instead) |
 | [_PREMAKE_COMMAND](_PREMAKE_COMMAND)           |  |
 | [_PREMAKE_DIR](_PREMAKE_DIR)                   |  |
 | [_PREMAKE_VERSION](_PREMAKE_VERSION)           | The version of the currently executing instance of Premake |
+| [_TARGET_OS](_TARGET_OS)                       | The currently targeted operating system |
 | [_WORKING_DIR](_WORKING_DIR)                   |  |
 | [architecture](architecture)                   |  |
 | [atl](atl)                                     | Use Microsoft's Active Template Library |
