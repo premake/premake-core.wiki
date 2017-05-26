@@ -18,6 +18,15 @@ Project configurations.
 
 Premake 5.0 or later.
 
+### Examples ###
+
+Disable the GCC warning about using old-style C casts (`-Wno-old-style-cast` command line argument):
+
+```lua
+filter "options:cc=gcc"
+  disablewarnings "old-style-cast"
+```
+
 ### See Also ###
 
 * [enablewarnings](enablewarnings)
