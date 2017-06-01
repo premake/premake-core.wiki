@@ -22,7 +22,7 @@ If you use Premake, feel free to add your organization or project to the lists b
 * [Decoda Lua IDE](https://github.com/unknownworlds/decoda)
 * [Density](https://github.com/centaurean/density)
 * [GpuCV](http://picoforge.int-evry.fr/cgi-bin/twiki/view/Gpucv/Web/WebHome)
-* [OOLua](https://oolua.org/)
+* [OOLua](http://oolua.org/)
 * [Open Dynamics Engine](http://www.ode.org/)
 * [The Unofficial OpenGL SDK](http://glsdk.sourceforge.net/docs/html/index.html), and the companion [Learning Modern Graphics eBook](http://alfonse.bitbucket.org/oldtut/)
 * [TinyXML++](https://github.com/rjpcomputing/ticpp)
