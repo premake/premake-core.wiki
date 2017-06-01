@@ -32,7 +32,7 @@ Premake 5.0 and later. Versions are currently only implemented for Visual Studio
 Specify version 110 of the Windows platform toolset.
 
 ```lua
-toolset "msc-110" -- or...
+toolset "msc-v110" -- or...
 toolset "v100"    -- for those more familiar with Visual Studio's way
 ```
 
