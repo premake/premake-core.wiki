@@ -30,9 +30,9 @@
 | [cleanextensions](cleanextensions)             |  |
 | [clr](clr)                                     | Use Microsoft's Common Language Runtime |
 | [configfile](configfile)                       |  |
+| [configmap](configmap)                         |  |
 | [configuration](configuration)                 |  |
 | [configurations](configurations)               |  |
-| [configmap](configmap)                         |  |
 | [copylocal](copylocal)                         |  |
 | [debugargs](debugargs)                         |  |
 | [debugcommand](debugcommand)                   |  |
@@ -81,23 +81,23 @@
 | [implibname](implibname)                       |  |
 | [implibprefix](implibprefix)                   |  |
 | [implibsuffix](implibsuffix)                   |  |
-| [includedirs](includedirs)                     |  |
 | [include](include)                             |  |
+| [includedirs](includedirs)                     |  |
 | [includeexternal](includeexternal)             |  |
 | [inlining](inlining)                           | Tells the compiler when it should inline functions |
 | [kind](kind)                                   |  |
 | [language](language)                           |  |
 | [libdirs](libdirs)                             |  |
 | [linkbuildoutputs](linkbuildoutputs)           |  |
+| [linkgroups](linkgroups)                       | Turn on/off linkgroups for gcc/clang |
 | [linkoptions](linkoptions)                     | Additional linker options (passed directly to linker) |
 | [links](links)                                 |  |
-| [linkgroups](linkgroups)                       | Turn on/off linkgroups for gcc/clang |
 | [locale](locale)                               |  |
 | [location](location)                           | Specifies the directory for the generated workspace/project file |
 | [makesettings](makesettings)                   |  |
 | [namespace](namespace)                         |  |
-| [nuget](nuget)                                 |  |
 | [nativewchar](nativewchar)                     |  |
+| [nuget](nuget)                                 |  |
 | [objdir](objdir)                               | Output dir for object/intermediate files |
 | [optimize](optimize)                           | Optimization level |
 | [pchheader](pchheader)                         | Precompiled header file |
@@ -120,7 +120,6 @@
 | [rule](rule)                                   |  |
 | [rules](rules)                                 |  |
 | [runtime](runtime)                             |  |
-| [workspace](workspace)                         |  |
 | [startproject](startproject)                   |  |
 | [strictaliasing](strictaliasing)               |  |
 | [symbols](symbols)                             | Turn symbol generation on/off |
@@ -140,6 +139,7 @@
 | [vectorextensions](vectorextensions)           | Enable hardware vector extensions |
 | [vpaths](vpaths)                               |  |
 | [warnings](warnings)                           |  |
+| [workspace](workspace)                         |  |
 
 
 ### Builtin Extension APIs ###
