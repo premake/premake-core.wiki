@@ -139,7 +139,7 @@
 | [prelinkmessage](prelinkmessage)                          |  |
 | [project](project)                                        |  |
 | [propertydefinition](propertydefinition)                  |  |
-| [rebuildcommands](rebuild commands)                       |  |
+| [rebuildcommands](rebuildcommands)                        |  |
 | [resdefines](resdefines)                                  |  |
 | [resincludedirs](resincludedirs)                          |  |
 | [resoptions](resoptions)                                  |  |
