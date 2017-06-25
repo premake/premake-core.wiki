@@ -10,6 +10,7 @@ architecture ("value")
 
 * x86
 * x86_64
+* ARM
 
 More values may be added by [add-on modules](Modules).
 
