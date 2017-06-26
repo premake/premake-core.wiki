@@ -19,7 +19,7 @@ Welcome to the **Premake 5  User Guide** !
 * [Linking](Linking)
 * [Configurations and Platforms](Configurations-and-Platforms)
 * [Filters](Filters)
-* [Build Settings](Build_Settings)
+* [Build Settings](Build-Settings)
 * [Command Line Arguments](Command_Line_Arguments)
 * [Using Modules](Using-Modules)
 * [Tutorials](Tutorials)
