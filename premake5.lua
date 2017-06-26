@@ -15,15 +15,123 @@ newaction {
 	end
 }
 
-function m.findTableDocs(tbl)
+local luaStandardFunctions = {
+	"debug.debug",
+	"debug.gethook",
+	"debug.getinfo",
+	"debug.getlocal",
+	"debug.getmetatable",
+	"debug.getregistry",
+	"debug.getupvalue",
+	"debug.getuservalue",
+	"debug.sethook",
+	"debug.setlocal",
+	"debug.setmetatable",
+	"debug.setupvalue",
+	"debug.setuservalue",
+	"debug.traceback",
+	"debug.upvalueid",
+	"debug.upvaluejoin",
+	"io.close",
+	"io.flush",
+	"io.input",
+	"io.lines",
+	"io.open",
+	"io.output",
+	"io.popen",
+	"io.read",
+	"io.tmpfile",
+	"io.type",
+	"io.write",
+	"math.abs",
+	"math.acos",
+	"math.asin",
+	"math.atan",
+	"math.ceil",
+	"math.cos", 
+	"math.deg", 
+	"math.exp", 
+	"math.floor",
+	"math.fmod",
+	"math.log",
+	"math.max",
+	"math.min",
+	"math.modf",
+	"math.rad",
+	"math.random",
+	"math.randomseed",
+	"math.sin",
+	"math.sqrt",
+	"math.tan",
+	"math.tointeger",
+	"math.type",
+	"math.ult",
+	"os.clock",
+	"os.date",
+	"os.difftime",
+	"os.execute",
+	"os.exit",
+	"os.getenv",
+	"os.remove",
+	"os.rename",
+	"os.setlocale",
+	"os.time",
+	"os.tmpname",
+	"string.byte",
+	"string.char",
+	"string.dump",
+	"string.find",
+	"string.format",
+	"string.gmatch",
+	"string.gsub",
+	"string.len",
+	"string.lower",
+	"string.match",
+	"string.pack",
+	"string.packsize",
+	"string.rep",
+	"string.reverse",
+	"string.sub",
+	"string.unpack",
+	"string.upper",
+	"table.concat",
+	"table.insert",
+	"table.move",
+	"table.pack",
+	"table.remove",
+	"table.sort",
+	"table.unpack",
+	"utf8.char",
+	"utf8.codepoint",
+	"utf8.codes",
+	"utf8.len",
+	"utf8.offset",
+}
+
+
+function m.findTableDocs(file, tbl)
+	if (tbl == "_G") then
+		return 
+	end
+
+	file:write("---\n")
+	file:write("\n")
+
 	printf("Table '%s'.", tbl)
 	for name, f in pairs(_G[tbl]) do
-		if type(f) == "function" and not os.isfile(tbl .. '.' .. name .. '.md') then
-			printf("  No docs for '%s.%s'.", tbl, name)
-			--local info = debug.getinfo(f, "Sl")
-			--printf("  %s", info.source)
+		name = tbl .. '.' .. name
+		if not table.contains(luaStandardFunctions, name) then
+			if type(f) == "function" then
+				file:write(string.format("* [%s](%s)\n", name, name))
+
+				if not os.isfile(name .. '.md') then
+					printf("  No docs for '%s'.", name)
+				end
+			end
 		end
 	end
+
+	file:write("\n")
 	print("")
 end
 
@@ -147,22 +255,31 @@ function m.execute()
 	end
 	print("")
 
-	-- find documentation for os.
-	m.findTableDocs("os")
-	m.findTableDocs("table")
-	m.findTableDocs("path")
-	m.findTableDocs("http")
-	m.findTableDocs("buffered")
-	m.findTableDocs("string")
-	m.findTableDocs("term")
-	m.findTableDocs("zip")
-	m.findTableDocs("premake")
+	-- find documentation for some known tables.
+	local file = io.open ('Lua-Library-Additions.md', "w")
+	if file then
+		m.findTableDocs(file, "buffered")
+		m.findTableDocs(file, "criteria")
+		m.findTableDocs(file, "debug")
+		m.findTableDocs(file, "http")
+		m.findTableDocs(file, "io")
+		m.findTableDocs(file, "json")
+		m.findTableDocs(file, "math")
+		m.findTableDocs(file, "os")
+		m.findTableDocs(file, "package")
+		m.findTableDocs(file, "path")
+		m.findTableDocs(file, "premake")
+		m.findTableDocs(file, "string")
+		m.findTableDocs(file, "table")
+		m.findTableDocs(file, "term")
+		m.findTableDocs(file, "utf8")
+		m.findTableDocs(file, "zip")
+	end
 
 	printf("Global variables.")
 	for name, f in pairs(_G) do
-		if (type(f) ~= "function") and (type(f) ~= "table") and not os.isfile(name .. '.md') then
+		if (type(f) ~= "table") and (type(f) ~= "function") and not os.isfile(name .. '.md') then
 			printf("  No docs for '%s'.", name)
 		end
 	end
-
 end
