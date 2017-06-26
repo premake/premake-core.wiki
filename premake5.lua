@@ -108,6 +108,31 @@ local luaStandardFunctions = {
 	"utf8.offset",
 }
 
+function getArgs(fun)
+	local args = {}
+	local hook = debug.gethook()
+
+	local argHook = function( ... )
+		local info = debug.getinfo(3)
+		if 'pcall' ~= info.name then return end
+
+		for i = 1, math.huge do
+			local name, value = debug.getlocal(2, i)
+			if '(*temporary)' == name then
+				debug.sethook(hook)
+				error('')
+				return
+			end
+			table.insert(args,name)
+		end
+	end
+
+	debug.sethook(argHook, "c")
+	pcall(fun)
+
+	return args
+end
+
 
 function m.findTableDocs(file, tbl)
 	if (tbl == "_G") then
@@ -126,6 +151,27 @@ function m.findTableDocs(file, tbl)
 
 				if not os.isfile(name .. '.md') then
 					printf("  No docs for '%s'.", name)
+					local args = getArgs(f)
+
+					local output = io.open (name .. '.md', "w")
+					output:write(string.format("%s - This document was generated, contribute by properly documenting this API.\n", name))
+					output:write(string.format("\n"))
+					output:write(string.format("```lua\n"))
+					output:write(string.format("%s(%s)\n", name,  table.concat(args, ", ")))
+					output:write(string.format("```\n"))
+					output:write(string.format("\n"))
+					output:write(string.format("### Parameters ###\n"))
+					output:write(string.format("\n"))
+					for k, n in ipairs(args) do
+						output:write(string.format("* `%s` - needs documentation.\n", n))
+					end
+					output:write(string.format("\n"))
+					output:write(string.format("### Availability ###\n"))
+					output:write(string.format("\n"))
+					output:write(string.format("Premake 5.0.0 alpha 12 or later.\n"))
+					output:write(string.format("\n"))
+
+					output.close()
 				end
 			end
 		end
@@ -229,7 +275,7 @@ function m.execute()
 			elseif f.allowed then
 				file:write(string.format("`%s` one of:\n", m.paramName(f)))
 				for _, n in ipairs(f.allowed) do
-				file:write(string.format("* `%s` - needs documentation.\n", n))
+					file:write(string.format("* `%s` - needs documentation.\n", n))
 				end
 			else
 				file:write(string.format("`%s` - needs documentation.\n", m.paramName(f)))
@@ -256,7 +302,7 @@ function m.execute()
 	print("")
 
 	-- find documentation for some known tables.
-	local file = io.open ('Lua-Library-Additions.md', "w")
+	local file = io.open ('Lua-Library-Additions.updated', "w")
 	if file then
 		m.findTableDocs(file, "buffered")
 		m.findTableDocs(file, "criteria")
