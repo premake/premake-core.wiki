@@ -8,7 +8,7 @@ Welcome to the **Premake 5  User Guide** !
 * [Building Premake](Building-Premake)
 * [Getting Help](Getting-Help)
 * [Who Uses Premake?](Who-Uses-Premake)
-* [About This Wiki](About_This_Wiki)
+* [About This Wiki](About-This-Wiki)
 
 ## Writing Premake Scripts ##
 
@@ -20,7 +20,7 @@ Welcome to the **Premake 5  User Guide** !
 * [Configurations and Platforms](Configurations-and-Platforms)
 * [Filters](Filters)
 * [Build Settings](Build-Settings)
-* [Command Line Arguments](Command_Line_Arguments)
+* [Command Line Arguments](Command-Line-Arguments)
 * [Using Modules](Using-Modules)
 * [Tutorials](Tutorials)
 * [More Topics…](Topics)
@@ -32,7 +32,7 @@ Welcome to the **Premake 5  User Guide** !
 * [Coding Conventions](Coding-Conventions)
 * [Overrides and Call Arrays](Overrides-and-Call-Arrays)
 * [Developing Modules](Developing-Modules)
-* [Adding a New Action](Adding-a-New-Action)
+* [Adding a New Action](Adding-a-new-Action)
 * Adding a New Toolset
 
 ## Premake Reference ##

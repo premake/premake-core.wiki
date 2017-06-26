@@ -48,8 +48,8 @@ Makefile projects currently have a few shortcomings. Help fixing these issues, o
 
 ## See Also ##
 
-* [Custom Build Commands](Custom_Build_Commands)
-* [Custom Rules](Custom_Rules)
+* [Custom Build Commands](Custom-Build-Commands)
+* [Custom Rules](Custom-Rules)
 * [buildcommands](buildcommands)
 * [buildoutputs](buildoutputs)
 * [cleancommands](cleancommands)

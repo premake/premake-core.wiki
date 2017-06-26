@@ -2,13 +2,13 @@
 
 Premake can be extended through the use of third-party modules. Modules can add support for new toolsets, languages, and frameworks as well as entirely new features. We keep [a community-maintained list of modules here on the wiki](Modules).
 
-To use a module, download or clone the module's repository to [one of Premake's search paths](Locating_Scripts), making sure that the destination folder has the same name as the module's main script, e.g. **qt/qt.lua**.
+To use a module, download or clone the module's repository to [one of Premake's search paths](Locating-Scripts), making sure that the destination folder has the same name as the module's main script, e.g. **qt/qt.lua**.
 
 ````
 $ git clone https://github.com/dcourtois/premake-qt qt
 ````
 
-Then simply call `require()` from your project or [system script](System_Scripts) to include it.
+Then simply call `require()` from your project or [system script](System-Scripts) to include it.
 
 ```lua
 require "qt"
@@ -24,13 +24,13 @@ require "build/qt"
 
 ### System Modules ###
 
-You may also put your modules anywhere on [Premake's search paths](Locating_Scripts), for example in **~/.premake**. In this case no path information is needed, and you can simply call:
+You may also put your modules anywhere on [Premake's search paths](Locating-Scripts), for example in **~/.premake**. In this case no path information is needed, and you can simply call:
 
 ```lua
 require "qt"
 ```
 
-If you wish to make a module always available to *all* of your projects, you may place the call to **require()** in your [system script](System_Scripts). In that case, the module will be automatically loaded each time Premake runs, and all of its features will be available.
+If you wish to make a module always available to *all* of your projects, you may place the call to **require()** in your [system script](System-Scripts). In that case, the module will be automatically loaded each time Premake runs, and all of its features will be available.
 
 
 ### Version Requirements ###

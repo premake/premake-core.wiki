@@ -10,15 +10,15 @@
 
 ## Major Features ##
 
-* [Custom Rules](Custom_Rules) (still experimental)
-* [Makefile Projects](Makefile_Projects)
+* [Custom Rules](Custom-Rules) (still experimental)
+* [Makefile Projects](Makefile-Projects)
 * [Modules](Modules)
 * [Per-Configuration File Lists](files)
 * [Per-File Configurations](configuration)
-* [Per-Project Configurations](Configurations_and_Platforms)
+* [Per-Project Configurations](Configurations-and-Platforms)
 * [Platforms](Configurations-and-Platforms)
-* [Removes](Removing_Values)
-* [System Scripts](System_Scripts)
+* [Removes](Removing-Values)
+* [System Scripts](System-Scripts)
 * [Tokens](Tokens)
 * [HTTP support](http.download)
 

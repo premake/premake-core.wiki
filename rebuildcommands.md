@@ -1,4 +1,4 @@
-Specifies one or more shell commands to be executed to rebuild a [Makefile project](Makefile_Projects).
+Specifies one or more shell commands to be executed to rebuild a [Makefile project](Makefile-Projects).
 
 ```lua
 rebuildcommands { "commands" }
@@ -10,7 +10,7 @@ rebuildcommands { "commands" }
 
 ### Applies To ###
 
-[Makefile projects](Makefile_Projects)
+[Makefile projects](Makefile-Projects)
 
 ### Availability ###
 
@@ -18,7 +18,7 @@ Premake 5.0 or later.
 
 ### Examples ###
 
-Use a [Makefile project](Makefile_Projects) to execute an external makefile.
+Use a [Makefile project](Makefile-Projects) to execute an external makefile.
 
 ```lua
 workspace "MyWorkspace"
@@ -43,8 +43,8 @@ project "MyProject"
 
 ## See Also ##
 
-* [Custom Build Commands](Custom_Build_Commands)
-* [Makefile Projects](Makefile_Projects)
+* [Custom Build Commands](Custom-Build-Commands)
+* [Makefile Projects](Makefile-Projects)
 * [buildcommands](buildcommands)
 * [buildmessage](buildmessage)
 * [buildoutputs](buildoutputs)

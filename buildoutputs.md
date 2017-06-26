@@ -24,5 +24,5 @@ Premake 5.0 or later.
 * [Custom Build Commands](Custom-Build-Commands)
 * [Custom Rules](Custom-Rules)
 * [buildcommands](buildcommands)
-* [builddependencies](builddependences)
+* [builddependencies](builddependencies)
 * [buildinputs](buildinputs)

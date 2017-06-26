@@ -35,7 +35,7 @@ filter 'files:**.lua'
 
 ```
 
-Use a [Makefile project](Makefile_Projects) to execute an external makefile.
+Use a [Makefile project](Makefile-Projects) to execute an external makefile.
 
 ```lua
 workspace "Workspace"
@@ -57,7 +57,7 @@ project "MyProject"
 ## See Also ##
 
 * [Custom Build Commands](Custom-Build-Commands)
-* [Makefile Projects](Makefile_Projects)
+* [Makefile Projects](Makefile-Projects)
 * [buildinputs](buildinputs)
 * [buildmessage](buildmessage)
 * [buildoutputs](buildoutputs)

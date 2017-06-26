@@ -2,7 +2,7 @@ A *configuration* is a collection of settings to apply to a build, including fla
 
 ## Build Configurations ##
 
-The [previous examples](Your_First_Script) showed how to specify build configurations.
+The [previous examples](Your-First-Script) showed how to specify build configurations.
 
 ```lua
 workspace "MyWorkspace"
@@ -23,7 +23,7 @@ workspace "MyWorkspace"
    configurations { "Froobniz", "Fozbat", "Cthulhu" }
 ```
 
-The meaning of the build configuration depends on the settings you apply to it, as shown in [the earlier examples](Your_First_Script).
+The meaning of the build configuration depends on the settings you apply to it, as shown in [the earlier examples](Your-First-Script).
 
 ```lua
 workspace "HelloWorld"

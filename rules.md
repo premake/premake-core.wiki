@@ -1,4 +1,4 @@
-Imports one or more [custom rules](Custom_Rules) into a project.
+Imports one or more [custom rules](Custom-Rules) into a project.
 
 ```lua
 rules { "rule_names" }
@@ -18,5 +18,5 @@ Premake 5.0 or later.
 
 ### See Also ###
 
-* [Custom Rules](Custom_Rules)
+* [Custom Rules](Custom-Rules)
 * [rule](rule)

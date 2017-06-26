@@ -4,7 +4,7 @@ Specifies the #include form of the precompiled header file name.
 pchheader ("name.h")
 ```
 
-See [Precompiled Headers](Precompiled_Headers) for more information.
+See [Precompiled Headers](Precompiled-Headers) for more information.
 
 ### Parameters ###
 
@@ -30,5 +30,5 @@ Premake 4.0 and up.
 
 ## See Also ##
 
-* [Precompiled Headers](Precompiled_Headers)
+* [Precompiled Headers](Precompiled-Headers)
 * [pchsource](pchsource)

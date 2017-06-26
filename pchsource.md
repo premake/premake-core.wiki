@@ -4,7 +4,7 @@ Specifies the C/C++ source code file which controls the compilation of the heade
 pchsource ("sourcefile.cpp")
 ```
 
-See [Precompiled Headers](Precompiled_Headers) for more information.
+See [Precompiled Headers](Precompiled-Headers) for more information.
 
 ### Parameters ###
 
@@ -22,5 +22,5 @@ Premake 4.0 and up.
 
 ## See Also ##
 
-* [Precompiled Headers](Precompiled_Headers)
+* [Precompiled Headers](Precompiled-Headers)
 * [pchheader](pchheader)

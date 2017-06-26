@@ -14,7 +14,7 @@ kind ("kind")
 | WindowedApp | An application which runs in a desktop window. This distinction does not apply on Linux, but is important on Windows and Mac OS X. |
 | SharedLib   | A shared library or DLL.                                |
 | StaticLib   | A static library.                                       |
-| Makefile    | A special configuration type which calls out to one or more external commands. The actual type of binary created is unspecified. See [Makefile Projects](Makefile_Projects) for more information. |
+| Makefile    | A special configuration type which calls out to one or more external commands. The actual type of binary created is unspecified. See [Makefile Projects](Makefile-Projects) for more information. |
 | Utility     | A configuration which contains only custom build rules. |
 | None        | A configuration which is not included in the build. Useful for projects containing only web pages, header files, or support documentation. |
 
@@ -58,4 +58,4 @@ project "MyProject"
 
 ### See Also ###
 
-* [Makefile Projects](Makefile_Projects)
+* [Makefile Projects](Makefile-Projects)

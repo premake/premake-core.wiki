@@ -18,7 +18,7 @@ Each keyword must include a prefix to specify which field should be tested. The 
   * [files](files)
   * [kind](kind)
   * [language](language)
-  * [options](options)
+  * [options](_OPTIONS)
   * [platforms](platforms)
   * [system](system)
   * [toolset](toolset)
@@ -83,7 +83,7 @@ filter { "Debug", "kind:*Lib" }
   targetsuffix "_d"
 ```
 
-Apply settings based on the presence of a [custom command line option](Command_Line_Options).
+Apply settings based on the presence of a [custom command line option](Command-Line-Arguments).
 
 ```lua
 -- Using an option like --localized

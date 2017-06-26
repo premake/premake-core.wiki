@@ -1,0 +1,223 @@
+---
+
+* [buffered.close](buffered.close)
+* [buffered.writeln](buffered.writeln)
+* [buffered.tostring](buffered.tostring)
+* [buffered.new](buffered.new)
+* [buffered.write](buffered.write)
+
+---
+
+* [criteria.allowPrefix](criteria.allowPrefix)
+* [criteria.matches](criteria.matches)
+* [criteria._word](criteria._word)
+* [criteria.new](criteria.new)
+* [criteria._delete](criteria._delete)
+* [criteria.flatten](criteria.flatten)
+* [criteria._compile](criteria._compile)
+
+---
+
+* [debug.prompt](debug.prompt)
+
+---
+
+* [http.post](http.post)
+* [http.get](http.get)
+* [http.download](http.download)
+* [http.reportProgress](http.reportProgress)
+* [http.escapeUrlParam](http.escapeUrlParam)
+
+---
+
+* [io.readfile](io.readfile)
+* [io.writefile](io.writefile)
+
+---
+
+* [json.encode](json.encode)
+* [json.encode_pretty](json.encode_pretty)
+* [json.decode](json.decode)
+
+---
+
+
+---
+
+* [os.getSystemTags](os.getSystemTags)
+* [os.uuid](os.uuid)
+* [os.touchfile](os.touchfile)
+* [os.host](os.host)
+* [os._is64bit](os._is64bit)
+* [os.comparefiles](os.comparefiles)
+* [os.getWindowsRegistry](os.getWindowsRegistry)
+* [os.matchname](os.matchname)
+* [os.isfile](os.isfile)
+* [os.stat](os.stat)
+* [os.isdir](os.isdir)
+* [os.matchdirs](os.matchdirs)
+* [os.translateCommandsAndPaths](os.translateCommandsAndPaths)
+* [os.findlib](os.findlib)
+* [os.findheader](os.findheader)
+* [os.outputof](os.outputof)
+* [os.matchfiles](os.matchfiles)
+* [os.match](os.match)
+* [os.islink](os.islink)
+* [os.is64bit](os.is64bit)
+* [os.ishost](os.ishost)
+* [os.is](os.is)
+* [os.chdir](os.chdir)
+* [os.getversion](os.getversion)
+* [os.get](os.get)
+* [os.target](os.target)
+* [os.translateCommands](os.translateCommands)
+* [os.matchnext](os.matchnext)
+* [os.compile](os.compile)
+* [os.writefile_ifnotequal](os.writefile_ifnotequal)
+* [os.rmdir](os.rmdir)
+* [os.realpath](os.realpath)
+* [os.pathsearch](os.pathsearch)
+* [os.mkdir](os.mkdir)
+* [os.execute](os.execute)
+* [os.istarget](os.istarget)
+* [os.matchdone](os.matchdone)
+* [os.matchstart](os.matchstart)
+* [os.matchisfile](os.matchisfile)
+* [os.executef](os.executef)
+* [os.getcwd](os.getcwd)
+* [os.chmod](os.chmod)
+* [os.copyfile](os.copyfile)
+* [os.locate](os.locate)
+* [os.getpass](os.getpass)
+
+---
+
+* [package.searchpath](package.searchpath)
+* [package.loadlib](package.loadlib)
+
+---
+
+* [path.getname](path.getname)
+* [path.rebase](path.rebase)
+* [path.join](path.join)
+* [path.isresourcefile](path.isresourcefile)
+* [path.translate](path.translate)
+* [path.getdirectory](path.getdirectory)
+* [path.getrelative](path.getrelative)
+* [path.appendextension](path.appendextension)
+* [path.iscppfile](path.iscppfile)
+* [path.isidlfile](path.isidlfile)
+* [path.replaceextension](path.replaceextension)
+* [path.isframework](path.isframework)
+* [path.isobjcfile](path.isobjcfile)
+* [path.hasextension](path.hasextension)
+* [path.normalize](path.normalize)
+* [path.isobjectfile](path.isobjectfile)
+* [path.getdrive](path.getdrive)
+* [path.isasmfile](path.isasmfile)
+* [path.isnativefile](path.isnativefile)
+* [path.iscppheader](path.iscppheader)
+* [path.isobjcppfile](path.isobjcppfile)
+* [path.islinkable](path.islinkable)
+* [path.isabsolute](path.isabsolute)
+* [path.wildcards](path.wildcards)
+* [path.iscfile](path.iscfile)
+* [path.getabsolute](path.getabsolute)
+* [path.getextension](path.getextension)
+* [path.appendExtension](path.appendExtension)
+* [path.getbasename](path.getbasename)
+
+---
+
+* [premake.utf8](premake.utf8)
+* [premake.touch](premake.touch)
+* [premake.out](premake.out)
+* [premake.push](premake.push)
+* [premake.override](premake.override)
+* [premake.isSemVer](premake.isSemVer)
+* [premake.generate](premake.generate)
+* [premake.callarray](premake.callarray)
+* [premake.alias](premake.alias)
+* [premake.resolveAlias](premake.resolveAlias)
+* [premake.warnOnce](premake.warnOnce)
+* [premake.eol](premake.eol)
+* [premake.checkVersion](premake.checkVersion)
+* [premake.xmlUtf8](premake.xmlUtf8)
+* [premake.x](premake.x)
+* [premake.w](premake.w)
+* [premake.quoted](premake.quoted)
+* [premake.pop](premake.pop)
+* [premake.outln](premake.outln)
+* [premake.indent](premake.indent)
+* [premake.error](premake.error)
+* [premake.filename](premake.filename)
+* [premake.escaper](premake.escaper)
+* [premake.esc](premake.esc)
+* [premake.findProjectScript](premake.findProjectScript)
+* [premake.captured](premake.captured)
+* [premake.warn](premake.warn)
+* [premake.clearWarnings](premake.clearWarnings)
+* [premake.capture](premake.capture)
+* [premake.info](premake.info)
+* [premake.callArray](premake.callArray)
+* [premake.downloadModule](premake.downloadModule)
+* [premake.showhelp](premake.showhelp)
+
+---
+
+* [string.escapepattern](string.escapepattern)
+* [string.hash](string.hash)
+* [string.explode](string.explode)
+* [string.plural](string.plural)
+* [string.sha1](string.sha1)
+* [string.findlast](string.findlast)
+* [string.contains](string.contains)
+* [string.capitalized](string.capitalized)
+* [string.endswith](string.endswith)
+* [string.startswith](string.startswith)
+* [string.lines](string.lines)
+
+---
+
+* [table.insertkeyed](table.insertkeyed)
+* [table.deepcopy](table.deepcopy)
+* [table.join](table.join)
+* [table.isempty](table.isempty)
+* [table.difference](table.difference)
+* [table.equals](table.equals)
+* [table.indexof](table.indexof)
+* [table.merge](table.merge)
+* [table.intersect](table.intersect)
+* [table.insertsorted](table.insertsorted)
+* [table.contains](table.contains)
+* [table.insertafter](table.insertafter)
+* [table.insertflat](table.insertflat)
+* [table.translate](table.translate)
+* [table.flatten](table.flatten)
+* [table.implode](table.implode)
+* [table.arraycopy](table.arraycopy)
+* [table.filterempty](table.filterempty)
+* [table.foreachi](table.foreachi)
+* [table.unique](table.unique)
+* [table.filter](table.filter)
+* [table.shallowcopy](table.shallowcopy)
+* [table.replace](table.replace)
+* [table.tostring](table.tostring)
+* [table.keys](table.keys)
+* [table.fold](table.fold)
+* [table.extract](table.extract)
+
+---
+
+* [term.getTextColor](term.getTextColor)
+* [term.popColor](term.popColor)
+* [term.setTextColor](term.setTextColor)
+* [term.pushColor](term.pushColor)
+
+---
+
+
+---
+
+* [zip.extract](zip.extract)
+

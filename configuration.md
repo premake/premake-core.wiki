@@ -66,7 +66,7 @@ configuration { "Debug", "*Lib" }
   targetsuffix "_d"
 ```
 
-Apply settings based on the presence of a [custom command line option](Command_Line_Options).
+Apply settings based on the presence of a [custom command line option](Command-Line-Arguments).
 
 ```lua
 -- Using an option like --localized

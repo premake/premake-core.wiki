@@ -5,9 +5,9 @@ For convenience, Premake follows the Visual Studio conventions for structuring a
 
 At the top level of every build is a *workspace*, acting as a container for *projects*. Other tools, notably Visual Studio, may use the term *solution*.
 
-Workspaces define a common set of [build configurations and platforms](Configurations_and_Platforms) to be used across all of the contained projects. You may also specify additional build settings (defines, include paths, etc.) at this level which will be similarly inherited by the projects.
+Workspaces define a common set of [build configurations and platforms](Configurations-and-Platforms) to be used across all of the contained projects. You may also specify additional build settings (defines, include paths, etc.) at this level which will be similarly inherited by the projects.
 
-Workspaces are defined using the [workspace](workspace) function. Most builds will need only a single workspace, but you are free to create more if needed. Build configurations are specified using the [configurations](configurations) function and are required; see [Configurations and Platforms](Configurations_and_Platforms) for more information.
+Workspaces are defined using the [workspace](workspace) function. Most builds will need only a single workspace, but you are free to create more if needed. Build configurations are specified using the [configurations](configurations) function and are required; see [Configurations and Platforms](Configurations-and-Platforms) for more information.
 
 ```lua
 workspace "HelloWorld"

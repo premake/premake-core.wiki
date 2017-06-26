@@ -1,6 +1,6 @@
 There are a few different ways that you can add custom commands to your Premake-generated builds: *pre- and post-build stages*, *custom build commands*, and *custom rules*.
 
-You can also use [Makefile projects](Makefile_Projects) to execute external shell scripts or makefiles, rather than use the normal build system.
+You can also use [Makefile projects](Makefile-Projects) to execute external shell scripts or makefiles, rather than use the normal build system.
 
 ## Pre- and Post-Build Stages ##
 

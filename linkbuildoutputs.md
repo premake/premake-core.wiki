@@ -21,7 +21,7 @@ Premake 5.0 or later.
 
 ### Examples ###
 
-Use [custom build commands](Custom_Build_Commands) to copy Wavefront .obj model files around without the linker trying to link them:
+Use [custom build commands](Custom-Build-Commands) to copy Wavefront .obj model files around without the linker trying to link them:
 
 ```lua
 filter "**/models/**.obj"
@@ -43,7 +43,7 @@ filter "**/models/**.obj"
 
 ### See Also ###
 
-* [Custom Build Commands](Custom_Build_Commands)
-* [Custom Rules](Custom_Rules)
+* [Custom Build Commands](Custom-Build-Commands)
+* [Custom Rules](Custom-Rules)
 * [buildcommands](buildcommands)
 * [compilebuildoutputs](compilebuildoutputs)

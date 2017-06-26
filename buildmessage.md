@@ -21,6 +21,6 @@ Premake 5.0 or later.
 
 ### See Also ###
 
-* [Custom Build Commands](Custom_Build_Commands)
-* [Custom Rules](Custom_Rules)
+* [Custom Build Commands](Custom-Build-Commands)
+* [Custom Rules](Custom-Rules)
 * [buildcommands](buildcommands)
