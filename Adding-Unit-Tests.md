@@ -37,7 +37,7 @@ When you're all done, your module should now look like:
 
 Premake's automated testing module is considered an advanced, developer-only feature which is not enabled by default. To enable it, you simply need to add the line `test = require("self-test")` somewhere it will be executed before your tests run. 
 
-The best place to put it is in your [system script](https://github.com/premake/premake-core/wiki/System_Scripts), which will make the testing action available to all of your projects. But if that isn't feasible for you or your users, you can also place it in your project or testing script.
+The best place to put it is in your [system script](System-Scripts), which will make the testing action available to all of your projects. But if that isn't feasible for you or your users, you can also place it in your project or testing script.
 
 Premake's own code makes use of the latter approach: its `premake5.lua` script defines a custom action named "test", which in turn enables the built-in testing module:
 

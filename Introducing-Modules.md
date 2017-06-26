@@ -83,5 +83,5 @@ local luckyEight = lucky.makeNumberLucky(8)
 
 That's all there to it!
 
-Note that if you decide you want to [share your module](https://github.com/premake/premake-core/wiki/Modules) with other people, there are a [few other considerations to make](Sharing-Your-Module).
+Note that if you decide you want to [share your module](Modules) with other people, there are a [few other considerations to make](Sharing-Your-Module).
 
