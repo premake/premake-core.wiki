@@ -5,7 +5,7 @@ If you think something should be possible and you can't figure out how to do it,
 |                                                 |                                                          |
 |-------------------------------------------------|----------------------------------------------------------|
 | Specify the type of binary output (library, executable) | [kind](kind)                                     |
-| Specify source code files                       | [files](files), [removefiles](Removing_Values)           |
+| Specify source code files                       | [files](files), [removefiles](Removing-Values)           |
 | Define compiler or preprocessor symbols         | [defines](defines)                                       |
 | Locate include files                            | [includedirs](includedirs)                               |
 | Set up precompiled headers                      | [pchheader](pchheader), [pchsource](pchsource)           |
