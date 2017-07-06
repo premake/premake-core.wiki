@@ -24,3 +24,7 @@ Link against some NuGet packages.
 project "foo"
    nuget { "sdl2.v140:2.0.4", "sdl2.v140.redist:2.0.4" }
 ```
+
+### See Also ###
+
+* [nugetsource](nugetsource)
