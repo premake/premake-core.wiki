@@ -1,12 +1,12 @@
-nugetsource
+Used to specify the NuGet package source. Only NuGet "galleries" are currently supported. Defaults to the official NuGet Gallery at nuget.org.
 
 ```lua
-nugetsource "value"
+nugetsource "url"
 ```
 
 ### Parameters ###
 
-`value` - needs documentation.
+`url` is the NuGet v3 feed URL.
 
 ### Applies To ###
 
@@ -19,6 +19,6 @@ Premake 5.0.0 alpha 12 or later.
 ### Examples ###
 
 ```lua
-nugetsource "value"
+nugetsource "https://api.nuget.org/v3/index.json"
 ```
 
