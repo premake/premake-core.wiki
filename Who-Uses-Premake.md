@@ -28,4 +28,4 @@ If you use Premake, feel free to add your organization or project to the lists b
 * [TinyXML++](https://github.com/rjpcomputing/ticpp)
 * [VDrift](http://vdrift.net/)
 * [PacketNgin](https://github.com/packetngin/rtos)
-* [recastnavigation](https://github.com/recastnavigation/recastnavigation)
+* [Recast Navigation](https://github.com/recastnavigation/recastnavigation)
