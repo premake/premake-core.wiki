@@ -29,3 +29,4 @@ If you use Premake, feel free to add your organization or project to the lists b
 * [VDrift](http://vdrift.net/)
 * [PacketNgin](https://github.com/packetngin/rtos)
 * [Recast Navigation](https://github.com/recastnavigation/recastnavigation)
+* [wxFormBuilder](https://github.com/wxFormBuilder/wxFormBuilder)
