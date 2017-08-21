@@ -1,7 +1,7 @@
 Capitalizes the first letter of a string.
 
 ```lua
-s = string.capitalize("s")
+s = string.capitalized("s")
 ```
 
 ### Parameters ###
