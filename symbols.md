@@ -8,7 +8,15 @@ By default, the generated project files will use the compilers default settings 
 
 ### Parameters ###
 
-`switch` can be 'On', 'Off' or 'Default'.
+`switch` is an identifier for symbol information.
+
+| Option      | Availability                |
+|-------------|-----------------------------|
+| `Default`   | Always available            |
+| `Off`       | Always available            |
+| `On`        | Always available            |
+| `FastLink`  | Visual Studio 2015 or newer |
+| `Full`      | Visual Studio 2017 or newer |
 
 ### Applies To ###
 
