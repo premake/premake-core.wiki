@@ -1,11 +1,8 @@
-os.execute - This document was generated, contribute by properly documenting this API.
+Execute a system command
 
 ```lua
-os.execute()
+os.execute("command")
 ```
-
-### Parameters ###
-
 
 ### Availability ###
 
