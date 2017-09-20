@@ -16,6 +16,8 @@ When linking against system libraries, do not include any prefix or file extensi
 
 * Objective C frameworks can be linked by explicitly including the ".framework" file extension.
 
+* For Visual Studio, this will add the specified project into References.  In contrast, 'dependson' generates a build order dependency in the solution between two projects.
+
 ### Applies To ###
 
 Project configurations.
