@@ -130,9 +130,9 @@ filter {}
 
 ### Clarifying Notes ###
 
-* When a filter is set, any previous filter operations will become inactive (or go out of scope).  In other words, initiating a filter acts as though a reset occurred first followed by setting the filter conditions.
+* When a filter is set, any previous filter operations will become inactive.  In other words, initiating a filter acts as though a reset occurred first, followed by setting a new filter condition.
 
-* Filters in some sense act as a scoping concept.  A currently set filter goes 'out of scope' when either a filter reset operation is invoked or a project definition is started.
+* Filters can be viewed as a scoping concept.  A currently set filter goes 'out of scope' when either a filter reset operation is invoked or a project definition is started.
 
 ### See Also ###
 
