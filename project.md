@@ -1,4 +1,4 @@
-Creates a new project, and makes it the active configuration scope.
+Creates a new project within the scope of a workspace.  Secondly, invoking project effectively resets any previous filters.
 
 ```lua
 project ("name")
