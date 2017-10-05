@@ -1,4 +1,4 @@
-Creates a new workspace, and make it the active configuration scope.
+Creates a new workspace.
 
 ```lua
 workspace ("name")
