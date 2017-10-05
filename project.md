@@ -1,4 +1,4 @@
-Creates a new project within the scope of a workspace.  Secondly, invoking project effectively resets any previous filters.
+Creates a new project within the scope of a workspace.  After a project is invoked, any previous filter settings are cleared (i.e., reset).
 
 ```lua
 project ("name")
