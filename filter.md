@@ -128,6 +128,12 @@ Finally, you can reset the filter and remove all active keywords by passing the 
 filter {}
 ```
 
+Additional Notes:
+
+* When a filter is set, any previous filter operations will become inactive (or go out of scope).  In other words, initiating a filter acts as though a reset occurred first followed by setting the filter conditions.
+
+* Filters in some sense act as a scoping concept.  A currently set filter goes 'out of scope' when either a filter reset operation is invoked or a project definition is started.
+
 ### See Also ###
 
 * [Filters](Filters)
