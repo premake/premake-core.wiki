@@ -1,4 +1,4 @@
-io.readfile - This document was generated, contribute by properly documenting this API.
+io.readfile - read a file.
 
 ```lua
 io.readfile(filename)
@@ -6,7 +6,7 @@ io.readfile(filename)
 
 ### Parameters ###
 
-* `filename` - needs documentation.
+* `filename` - a path to a filename.
 
 ### Availability ###
 
