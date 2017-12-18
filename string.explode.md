@@ -14,6 +14,19 @@ parts = string.explode("str", "pattern")
 A list of substrings.
 
 
+### Examples ###
+
+```lua
+e = "a\nmulti\nline\nstring\n"
+> for k,v in next, string.explode(e, "\n") do print(k, v) end
+1	a
+2	multi
+3	line
+4	string
+5	
+```
+
+
 ### Availability ###
 
 Premake 4.0 or later.
