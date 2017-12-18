@@ -1,4 +1,4 @@
-io.writefile - This document was generated, contribute by properly documenting this API.
+write `content` to the file at `filename`, which may or may not exist.
 
 ```lua
 io.writefile(filename, content)
@@ -6,8 +6,8 @@ io.writefile(filename, content)
 
 ### Parameters ###
 
-* `filename` - needs documentation.
-* `content` - needs documentation.
+* `filename` - string name of a file which need not exist.
+* `content` - string containing data to put in `filename`.
 
 ### Availability ###
 
