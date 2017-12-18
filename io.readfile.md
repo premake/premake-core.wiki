@@ -1,8 +1,10 @@
-read a file's contents.
+read a file's contents as a string.
 
 ```lua
 io.readfile(filename)
 ```
+
+get the individual file lines using [[string.explode|string.explode]].
 
 ### Parameters ###
 
