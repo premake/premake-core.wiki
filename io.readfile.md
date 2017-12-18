@@ -1,4 +1,4 @@
-io.readfile - read a file.
+read a file's contents.
 
 ```lua
 io.readfile(filename)
