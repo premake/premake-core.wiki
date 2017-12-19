@@ -69,7 +69,16 @@ filter "kind:SharedLib or StaticLib"
   defines { "LIBRARY_TARGET" }
 ```
 
-When multiple keywords are listed, an implicit **and** is assumed between them. If any keyword pattern fails to match the current context, the entire filter is skipped over. Lua's curly bracket list syntax must be used when multiple keywords are present.
+When multiple keywords are listed, an implicit **and** is assumed between them. Define compiler options only when using GNU Make and GCC.
+
+``lua
+filter { "action:gmake*", "toolset:gcc" }
+  buildoptions {
+    "-Wall", "-Wextra", "-Werror"
+  }
+```
+
+If any keyword pattern fails to match the current context, the entire filter is skipped over. Lua's curly bracket list syntax must be used when multiple keywords are present.
 
 Add a suffix to the debug versions of libraries.
 
