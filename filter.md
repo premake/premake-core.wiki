@@ -71,7 +71,7 @@ filter "kind:SharedLib or StaticLib"
 
 When multiple keywords are listed, an implicit **and** is assumed between them. Define compiler options only when using GNU Make and GCC.
 
-``lua
+```lua
 filter { "action:gmake*", "toolset:gcc" }
   buildoptions {
     "-Wall", "-Wextra", "-Werror"
