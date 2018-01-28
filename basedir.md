@@ -8,7 +8,7 @@ You do not normally need to set this value, as it is filled in automatically wit
 
 ### Parameters ###
 
-`value` is an absolute path, from with other paths contained by the configuration should be made relative.
+`value` is an absolute path, from which other paths contained by the configuration should be made relative.
 
 ### Applies To ###
 
