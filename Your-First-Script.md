@@ -70,7 +70,7 @@ Premake builds on the Lua runtime, adding functions for defining workspaces, pro
 
 Because of the descriptive nature of the Lua language, your build scripts will often look more like static configuration files than mini-programs, as you can see from the example above.
 
-You can [learn more about Lua here](http://www.lua.org/about.html) or from their [excellent reference manual](http://www.lua.org/manual/5.1/), but here's what you need to know to understand this example:
+You can [learn more about Lua here](http://www.lua.org/about.html) or from their [excellent reference manual](http://www.lua.org/manual/5.3/), but here's what you need to know to understand this example:
 
 * The identation whitespace is arbitrary; this is the way I happen to like it.
 
