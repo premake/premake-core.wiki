@@ -35,6 +35,9 @@ filter 'files:**.lua'
    -- One or more outputs resulting from the build (required)
    buildoutputs { '%{cfg.objdir}/%{file.basename}.c' }
 
+   -- One or more additional dependencies for this build command (optional)
+   buildinputs { 'path/to/file1.ext', 'path/to/file2.ext' }
+
 ```
 
 The basic syntax follows Visual Studio's model, but it should be easy to see how it would translate to makefiles.
