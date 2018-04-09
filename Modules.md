@@ -2,9 +2,12 @@
 
 These modules are shipped as part of Premake, and may be used out of the box with any source or binary package.
 
-* [CodeLite](https://github.com/premake/premake-codelite) : [CodeLite](http://www.codelite.org) support
-* [D](https://github.com/premake/premake-dlang) : [D](http://dlang.org) programming language support
-* [XCode](https://github.com/premake/premake-xcode) : XCode support
+* [CodeLite](https://github.com/premake/premake-core/tree/master/modules/codelite) : [CodeLite](http://www.codelite.org) support
+* [D](https://github.com/premake/premake-core/tree/master/modules/d) : [D](http://dlang.org) programming language support
+* [gmake](https://github.com/premake/premake-core/tree/master/modules/gmake) : Makefile generator
+* [Raw](https://github.com/premake/premake-core/tree/master/modules/raw) : Generate raw representation of Premake structures
+* [Visual Studio](https://github.com/premake/premake-core/tree/master/modules/vstudio) : Visual Studio (2005 - 2017) support
+* [XCode](https://github.com/premake/premake-core/tree/master/modules/xcode) : XCode support
 
 ## Third-Party Modules ##
 
@@ -28,7 +31,6 @@ These add-on modules are available from other developers; follow the links for m
 * [Pkgconfig](https://github.com/Geequlim/premake-modules/tree/master/pkgconfig) : pkg-config loader for premake
 * [Platform test](https://github.com/tarruda/premake-platform-test) : Perform platform checks in your premake configuration.
 * [Qt](https://github.com/dcourtois/premake-qt) : [Qt](https://www.qt.io) support
-* [Raw](https://github.com/premake/premake-raw) : Generate raw representation of Premake structures
 * [SlickEdit](https://github.com/TurkeyMan/premake-slickedit) : [SlickEdit](http://www.slickedit.com) support 
 * [VSLinux](https://github.com/LORgames/premake-vslinux) : [VSLinux](https://visualstudiogallery.msdn.microsoft.com/725025cf-7067-45c2-8d01-1e0fd359ae6e) support
 * [VS-Tool](https://github.com/TurkeyMan/premake-vstool) : GCC and Clang toolset Visual Studio support via [vs-tool](https://github.com/juj/vs-tool)
