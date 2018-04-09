@@ -96,3 +96,6 @@ The available tokens, and their replacements:
 | {MOVE}   | move /Y {args}                              | mv -f {args}    |
 | {RMDIR}  | rmdir /S /Q {args}                          | rm -rf {args}   |
 | {TOUCH}  | type nul >> {arg} && copy /b {arg}+,, {arg} | touch {args}    |
+
+## Tokens and Filters ##
+Tokens are not expanded in filters. See [issue 1306](https://github.com/premake/premake-core/issues/1036#issuecomment-379685035) for some illustrative examples. 
