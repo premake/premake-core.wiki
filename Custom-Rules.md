@@ -33,7 +33,7 @@ project "MyProject"
 
 ### Rule Properties ###
 
-The benefit of custom rules over [custom build commands](Custom-Build-Commands) is the ability to specify *properties*, which can then be set like any other project or configuration value. Properties are defined with with [propertydefinition](propertydefinition) functions, including default values which can be overridden by specific project configurations.
+The benefit of custom rules over [custom build commands](Custom-Build-Commands) is the ability to specify *properties*, which can then be set like any other project or configuration value. Properties are defined with [propertydefinition](propertydefinition) functions, including default values which can be overridden by specific project configurations.
 
 ```lua
 rule "MyCustomRule"
