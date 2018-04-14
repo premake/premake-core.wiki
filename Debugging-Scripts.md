@@ -1,3 +1,16 @@
+## ZeroBrane Studio ##
+
+Since Premake's update to 5.3, the only debugger that seems to be able to debug premake is the free ZeroBrane Studio IDE.
+
+* [Download ZeroBrane Studio](https://studio.zerobrane.com/) and install it
+* Compile a [debug build of Premake](Building-Premake). Your premake build should have built luasocket.dll, and there is a mobdebug.lua file in the root. Copy both alongside your premake executable to the location where you intend to run premake.
+* Run ZeroBrane Studio and in the Project dropdown, select **Start Debugger Server**.
+* There's also a Project tab. Right-click the root folder and select **Project Directory > Choose...** to select the root of the premake repository. Open the lua file you want to debug (you can start with _premake_init.lua) and set a breakpoint.
+* Run premake with your desired command line and append `--scripts=path_to_premake --debugger` path_to_premake is the root of the repository where src lives. This isn't necessary if you run premake in the same directory as the src folder. If all goes well premake should think for a moment and the debugger should flash indicating that it has broken execution.
+* An example command line would be `C:/my_project_folder/premake5.exe vs2015 --scripts=C:/premake_repo/ --debugger`
+
+## Old Methods ##
+
 ### Decoda ###
 
 You can debug your Premake project and [module](Developing-Modules) scripts using the [free Decoda IDE](https://github.com/unknownworlds/decoda).
@@ -32,6 +45,6 @@ Note that after using the plugin i noticed some issues
 - visual studio tends to stall a lot when loading a project 
 - i had some issues with another extension that i had installed ... a custom highlighter  
 
-### Other Options ###
+## Other Options ##
 
 It may also be possible to debug Premake scripts with [SLED](https://github.com/SonyWWS/SLED) or [Eclipse LDT](http://www.eclipse.org/ldt/). If you give either of these a try, [let us know what you find out!](https://groups.google.com/forum/#!forum/premake-development).
