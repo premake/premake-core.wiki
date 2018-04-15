@@ -16,6 +16,7 @@ If no value is set for a configuration, the toolset's default vector extension s
 | AVX         | Use Advanced Vector Extensions.                        |
 | SSE         | Use the basic SSE instruction set.                     |
 | SSE2        | Use the SSE2 instruction set.                          |
+| NEON        | Use the NEON instruction set (ARM processors)          |
 
 ### Applies To ###
 
