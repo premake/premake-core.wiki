@@ -12,7 +12,7 @@ configuration { "keywords" }
 
 The available sources for keywords. Keywords are not case-sensitive.
 
-* **Configuration names.** Any of the configuration names supplied to the **[configurations](http://industriousone.com/configurations)** or **[platforms](Platforms)** functions.
+* **Configuration names.** Any of the configuration names supplied to the **[configurations](configurations)** or **[platforms](Platforms)** functions.
 
 * **Action names** such as **vs2010** or **gmake**. See the [Quick Start](http://industriousone.com/premake/quick-start) for a complete list.
 
