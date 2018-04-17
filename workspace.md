@@ -4,7 +4,7 @@ Creates a new workspace.
 workspace ("name")
 ```
 
-Workspaces are the top-level objects in a Premake build script, and are synonymous with a Visual Studio solution. Each workspace contains one or more projects, which it turn contain the settings to generate a single binary target.
+Workspaces are the top-level objects in a Premake build script, and are synonymous with a Visual Studio solution. Each workspace contains one or more projects, which in turn contain the settings to generate a single binary target.
 
 ### Parameters ###
 
