@@ -35,15 +35,15 @@ Premake 5.0 or later.
 ```lua
 workspace "MyWorkspace"
    configurations { "Debug", "Release" }
-   platforms { "Windows", "Unix", "Mac" }
+   system { "Windows", "Unix", "Mac" }
 
-   filter "platforms:Windows"
+   filter "system:Windows"
       system "windows"
 
-   filter "platforms:Unix"
+   filter "system:Unix"
       system "linux"
 
-   filter "platforms:Mac"
+   filter "system:Mac"
       system "macosx"
 ```
 
