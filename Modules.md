@@ -36,3 +36,4 @@ These add-on modules are available from other developers; follow the links for m
 * [VS-Tool](https://github.com/TurkeyMan/premake-vstool) : GCC and Clang toolset Visual Studio support via [vs-tool](https://github.com/juj/vs-tool)
 * [WinRT](https://github.com/LORgames/premake-winrt) : Windows Runtime support
 * [WIX](https://github.com/mikisch81/premake-wix) : Premake extension to support WIX project files on Visual Studio
+* [Xbox 360](https://github.com/redorav/premake-xbox360) : Xbox 360 support
