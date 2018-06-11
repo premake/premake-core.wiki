@@ -1,4 +1,4 @@
-Specifies how a file or set of files should be treated during the compilation process. It is usually paired with a filter to select a file set. If no build action is specified for a file a default action will be used, based on the file's extension. Buildactions are only supported in C# projects.
+Specifies how a file or set of files should be treated during the compilation process. It is usually paired with a filter to select a file set. If no build action is specified for a file a default action will be used, based on the file's extension.
 
 ```lua
 buildaction ("action")
@@ -6,7 +6,10 @@ buildaction ("action")
 
 ### Parameters ###
 
-`action` is one of
+For C/C++, `action` is the name of the MSBuild action as defined by the vcxproj format; eg: `ClCompile`, `FxCompile`, `None`, etc, and may refer to any such action available to MSBuild.
+
+For C# projects, `buildaction` behaviour is special to support legacy implementation.
+In C#, `action` is one of
 
 | Action      | Description                                                           |
 |-------------|-----------------------------------------------------------------------|
@@ -28,7 +31,7 @@ File configurations.
 
 ### Availability ###
 
-Build actions are only supported for C# projects, and will be ignored for other project types.
+Build actions are currently supported for C/C++ and C# projects.
 
 `Compile`, `Copy`, `Embed`, and `None` are available in Premake 4.4 or later. All actions are available in Premake 5.0 or later.
 
