@@ -1,4 +1,4 @@
-Enable generatioin of position independent code.
+Enable generation of position independent code.
 
 ```lua
 pic "value"
