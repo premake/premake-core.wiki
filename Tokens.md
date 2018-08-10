@@ -38,8 +38,8 @@ cfg.architecture
 cfg.platform
 cfg.system
 cfg.buildcfg
-cfg.buildtarget -- (see "targets", below)
-cfg.linktarget -- (see "targets", below)
+cfg.buildtarget -- (see [target], below)
+cfg.linktarget -- (see [target], below)
 cfg.objdir
 
 file.path
