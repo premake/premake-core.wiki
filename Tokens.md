@@ -24,40 +24,45 @@ Some known tokens (feel free to add more as you use them):
 
 ```lua
 wks.name
-wks.location
+wks.location -- (location where the workspace/solution is written, not the premake-wks.lua file)
 
 prj.name
+prj.location -- (location where the project is written, not the premake-prj.lua file)
 prj.language
 prj.group
 
+cfg.longname
+cfg.shortname
+cfg.kind
 cfg.architecture
+cfg.platform
+cfg.system
 cfg.buildcfg
 cfg.buildtarget -- (see "targets", below)
-cfg.kind
 cfg.linktarget -- (see "targets", below)
-cfg.longname
 cfg.objdir
-cfg.platform
-cfg.shortname
-cfg.system
 
+file.path
 file.abspath
-file.basename
-file.name
 file.relpath
+file.directory
+file.reldirectory
+file.name
+file.basename -- (file part without extension)
+file.extension -- (including '.'; eg ".cpp")
 
 -- These values are available on build and link targets
--- Replace "target" with one of "cfg.buildtarget" or "cfg.linktarget"
-target.abspath
-target.basename
-target.bundlename
-target.bundlepath
-target.directory
-target.extension
-target.name
-target.prefix
-target.relpath
-target.suffix
+-- Replace [target] with one of "cfg.buildtarget" or "cfg.linktarget"
+[target].abspath
+[target].relpath
+[target].directory
+[target].name
+[target].basename -- (file part without extension)
+[target].extension -- (including '.'; eg ".cpp")
+[target].bundlename
+[target].bundlepath
+[target].prefix
+[target].suffix
 ```
 
 ## Command Tokens ##
