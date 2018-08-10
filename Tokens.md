@@ -53,6 +53,7 @@ file.extension -- (including '.'; eg ".cpp")
 
 -- These values are available on build and link targets
 -- Replace [target] with one of "cfg.buildtarget" or "cfg.linktarget"
+--   Eg: %{cfg.buildtarget.abspath}
 [target].abspath
 [target].relpath
 [target].directory
