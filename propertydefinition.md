@@ -48,6 +48,10 @@ For enum properties, a key-value table of the possible values of the property, a
 #### switch ####
 The value to be placed into the command line for this property. See the examples below for more information.
 
+#### separator ####
+For list properties, this sets the value of the list item separator when the list is written into project files. If not set, the value is ' '.
+Note that token strings are single elements, even if they evaluate to a table, so in that case you should wrap them with a table.concat call if you need a custom separator, e.g. %{table.concat(cfg.defines,";")} for Visual Studio.
+
 
 ### Applies To ###
 
