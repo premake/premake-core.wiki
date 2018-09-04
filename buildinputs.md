@@ -11,7 +11,7 @@ buildinputs { "inputs" }
 
 ### Applies To ###
 
-Project configurations and rules.
+Project configurations.
 
 
 ### Availability ###
