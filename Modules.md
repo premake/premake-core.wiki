@@ -14,8 +14,7 @@ These modules are shipped as part of Premake, and may be used out of the box wit
 
 These add-on modules are available from other developers; follow the links for more information. If you've developed a module you would like to share with others, feel free to add a link to the list!
 
-* [Android.mk](https://github.com/Meoo/premake-androidmk) : Generator for Android NDK's [ndk-build system]
-(https://developer.android.com/ndk/guides/build.html)
+* [Android.mk](https://github.com/Meoo/premake-androidmk) : Generator for Android NDK's [ndk-build system](https://developer.android.com/ndk/guides/build.html)
 * [Android Studio](https://github.com/polymonster/premake-android-studio) : Generate .gradle and CMakeLists for Android Studio
 * [Autoconf](https://github.com/Blizzard/premake-autoconf) : Autoconf tools for premake
 * [CMake](https://github.com/Geequlim/premake-modules/tree/master/cmake) : CMakeLists exporter for premake
