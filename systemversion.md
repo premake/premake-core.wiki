@@ -24,7 +24,16 @@ workspace "MyWorkspace"
    platforms { "Windows" }
 
    filter "platforms:Windows"
-      systemversion "10.0.10240.0"
+      systemversion "10.0.10240.0" -- To specify the version of the sdk you want
+```
+
+```lua
+workspace "MyWorkspace"
+   configurations { "Debug", "Release" }
+   platforms { "Windows" }
+
+   filter "platforms:Windows"
+      systemversion "latest" -- To use the latest version of the windows sdk available
 ```
 
 ### See Also ###
