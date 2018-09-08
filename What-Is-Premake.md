@@ -56,7 +56,7 @@ Done.
 
 The current development version of Premake 5.0 can generate C, C++, or C# projects targeting:
 
-* Microsft Visual Studio 2008-2015
+* Microsft Visual Studio 2008-2017
 * GNU Make, including Cygwin and MinGW
 * Xcode
 * Codelite
