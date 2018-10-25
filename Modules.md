@@ -32,6 +32,7 @@ These add-on modules are available from other developers; follow the links for m
 * [Pkgconfig](https://github.com/Geequlim/premake-modules/tree/master/pkgconfig) : pkg-config loader for premake
 * [Platform test](https://github.com/tarruda/premake-platform-test) : Perform platform checks in your premake configuration.
 * [Qt](https://github.com/dcourtois/premake-qt) : [Qt](https://www.qt.io) support
+* [qmake](https://github.com/Gaztin/premake-qmake) : Generator for Qt's build tool [qmake](http://doc.qt.io/qt-5/qmake-manual.html).
 * [SlickEdit](https://github.com/TurkeyMan/premake-slickedit) : [SlickEdit](http://www.slickedit.com) support 
 * [VSLinux](https://github.com/LORgames/premake-vslinux) : [VSLinux](https://visualstudiogallery.msdn.microsoft.com/725025cf-7067-45c2-8d01-1e0fd359ae6e) support
 * [VS-Tool](https://github.com/TurkeyMan/premake-vstool) : GCC and Clang toolset Visual Studio support via [vs-tool](https://github.com/juj/vs-tool)
