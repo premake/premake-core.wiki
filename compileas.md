@@ -7,21 +7,22 @@ compileas "value"
 ### Parameters ###
 
 `value` one of:
-* `Default` - needs documentation.
-* `C` - needs documentation.
-* `C++` - needs documentation.
+* `Default` - Compile based on file extensions that have been built into premake.
+* `C` - Compile as a C source file.
+* `C++` - Compile as a C++ source file.
 
 ### Applies To ###
 
-The `config` scope.
+The `project` scope.
 
 ### Availability ###
 
-Premake 5.0.0 alpha 12 or later.
+Premake 5.0.0 alpha 13 or later.
 
 ### Examples ###
 
 ```lua
-compileas "value"
+filter { "files:**.c" }
+    compileas "C++"
 ```
 
