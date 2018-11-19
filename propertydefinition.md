@@ -49,8 +49,13 @@ For enum properties, a key-value table of the possible values of the property, a
 The value to be placed into the command line for this property. See the examples below for more information.
 
 #### separator ####
-For list properties, this sets the value of the list item separator when the list is written into project files. If not set, the value is ' '.
-Note that token strings are single elements, even if they evaluate to a table, so in that case you should wrap them with a table.concat call if you need a custom separator, e.g. %{table.concat(cfg.defines,";")} for Visual Studio.
+For list properties, this sets the value of the list item separator in the command line.<br>
+gmake2: Default value is ' '. If a switch is set, the separator is ignored and instead the switch is duplicated.<br>
+VS201x: If set, the list is concatenated by the separator and placed behind a single switch. If not set, the switch is duplicated.
+
+#### category ####
+Visual Studio only.
+If set, the property is placed in a subcategory with the specified name in the VS project properties section. If not set, the property is placed in the subcategory "General".
 
 
 ### Applies To ###
@@ -111,3 +116,6 @@ Enum properties are set using the value names.
 filter "configurations:Release"
   myCustomRuleVars { OptimizationLevel = "None" }
 ```
+
+### Old Version issues ###
+- As of premake 5.0 alpha13 and earlier, list properties in VS did not work as intended, contents could only be added once as a single element (preprocessed by a table.concat call) or else the project would be illformatted.
