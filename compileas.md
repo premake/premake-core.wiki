@@ -13,7 +13,7 @@ compileas "value"
 
 ### Applies To ###
 
-The `project` scope.
+The `workspace`, `project` or `file` scope.
 
 ### Availability ###
 
