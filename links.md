@@ -12,7 +12,7 @@ When linking against another project in the same workspace, specify the project 
 
 When linking against system libraries, do not include any prefix or file extension. Premake will use the appropriate naming conventions for the current platform. With two exceptions:
 
-* Managed C++ projects can link against managed assemblies by explicitly specifying the ".dll" file extension. Unmanaged libraries should continued to be specified without any decoration.
+* Managed C++ projects can link against managed assemblies by explicitly specifying the ".dll" file extension. Unmanaged libraries should continue to be specified without any decoration.
 
 * Objective C frameworks can be linked by explicitly including the ".framework" file extension.
 
