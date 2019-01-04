@@ -11,6 +11,7 @@ characterset ("value")
 * `Default`: the default encoding for the toolset; usually `Unicode`
 * `MBCS`: Multi-byte Character Set; currently Visual Studio only
 * `Unicode`: Unicode character encoding
+* `ASCII`: No actual character set
 
 ### Applies To ###
 
