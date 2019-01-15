@@ -1,12 +1,12 @@
 xcodebuildsettings
 
 ```lua
-xcodebuildsettings { "value" }
+xcodebuildsettings { ["key"] = "value" }
 ```
 
 ### Parameters ###
 
-`value` - needs documentation.
+key/value pairs to apply to `buildSettings` blocks of the generated `pbxproj`
 
 ### Applies To ###
 
@@ -19,6 +19,12 @@ Premake 5.0.0 alpha 12 or later.
 ### Examples ###
 
 ```lua
-xcodebuildsettings { "value" }
+xcodebuildsettings { ["MY_KEY"] = "MY_VALUE" }
 ```
+will generate:
 
+    buildSettings = {
+        ...
+        MY_KEY = MY_VALUE;
+        ...
+    }
