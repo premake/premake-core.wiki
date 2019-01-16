@@ -18,6 +18,20 @@ Project configurations.
 
 Premake 5.0 or later.
 
+Xcode project generation does not yet support `disablewarnings`. As a workaround, you can use [[xcodebuildsettings]] like this:
+
+```lua
+xcodebuildsettings { 
+    WARNING_CFLAGS = "-Wall -Wextra " ..
+        "-Wno-missing-field-initializers " ..
+        "-Wno-unknown-pragmas " ..
+        "-Wno-unused-parameter " ..
+        "-Wno-unused-local-typedef " ..
+        "-Wno-missing-braces " ..
+        "-Wno-microsoft-anon-tag "
+}
+```
+
 ### Examples ###
 
 Disable the GCC warning about using old-style C casts (`-Wno-old-style-cast` command line argument):
