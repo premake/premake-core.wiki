@@ -4,6 +4,10 @@ customtoolnamespace
 customtoolnamespace "value"
 ```
 
+Only used by Visual Studio .NET targets.
+
+Maps to `<CustomToolNamespace>` MSBuild element.
+
 ### Parameters ###
 
 `value` - needs documentation.
