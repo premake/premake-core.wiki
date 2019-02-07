@@ -71,7 +71,7 @@ For reference, here is the [Clang Compiler User's Manual section on precompiled 
 
 The important things to remember here are:
 
-* If you want your code to build with precompiled headers in Visual Studio, your `#include` statement must be exactly the same in all source code files.
+* If you want your code to build with precompiled headers in Visual Studio, your `#include` statement must be exactly the same in all source code files. Or you can use compiler option /FI (Name Forced Include File) https://docs.microsoft.com/en-us/cpp/build/reference/fi-name-forced-include-file?view=vs-2017
 
 * When specifying the PCH header in your Premake script, the value provided should match the value in your source code's `#include` statements exactly.
 
