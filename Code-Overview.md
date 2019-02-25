@@ -2,7 +2,7 @@
 
 The Premake source code is organized into a few different folders:
 
-* `src/actions` contains the code for the built-on actions and exporters, e.g. "vs2012" or "gmake". We are gradually these migrating these into independent modules, but for now they live here.
+* `src/actions` contains the code for the built-on actions and exporters, e.g. "vs2012" or "gmake". We are gradually migrating these into independent modules, but for now they live here.
 
 * `src/base` contains the core Lua scripts, the code that is used to read and process your project scripts, and supporting logic for the actions and exporters.
 
