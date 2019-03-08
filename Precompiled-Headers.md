@@ -45,6 +45,13 @@ If you actually do want to include a path in the include statement, you must mat
 
 If you need more information, or a more step-by-step explanation, here is [a good article on CodeProject](http://www.codeproject.com/Articles/320056/Projects-in-Visual-Cplusplus-2010-Part-3-Precompil) that covers the process of setting up precompiled headers for Visual Studio.
 
+Note: When specifying `pchsource` make sure to include the path to the `pchsource` file just like you would for your regular source files. Otherwise Visual Studio will not build the ***.pch** file. An example is provided where src_dir is the path to your source code.
+
+```
+   pchsource(src_dir.."stdafx.cpp")
+   files{src_dir.."**.h", src_dir.."**.cpp"}
+```
+
 ### Considerations for Non-Visual Studio Tools ###
 
 Premake does its best to make all of this just work transparently across all of its supported toolsets. For instance, if your header is located in a folder called `includes` and you set up your project like:
