@@ -28,6 +28,11 @@ filter "configurations:Release"
   defines { "NDEBUG" }
   optimize "On"
 
+-- This is a sneaky bug (assuming you always want to link against these lib files). 
+-- Because the last filter set was Release. These libraries will only be linked for release.
+-- To fix this place this after the "Deactivate" filter call below. Or before any filter calls.
+links { "png", "zlib" }
+
 -- "Deactivate" the current filter; these settings will apply
 -- to the entire workspace or project (whichever is active)
 filter {}
