@@ -26,7 +26,7 @@ flags { "flag_list" }
 | NoImportLib           | Prevent the generation of an import library for a Windows DLL.      |
 | NoIncrementalLink     | Disable support for Visual Studio's incremental linking feature.    |
 | NoManifest            | Prevent the generation of a manifest for Windows executables and shared libraries. |
-| NoMinimalRebuild      | Disable Visual Studio's [minimal rebuild feature][1]. As a sidenote this has been deprecated as of vs2015.               |
+| NoMinimalRebuild      | Disable Visual Studio's [minimal rebuild feature][1].| This has been deprecated as of vs2015.|
 | NoPCH                 | Disable precompiled header support. If not specified, the toolset default behavior will be used. |
 | NoRuntimeChecks       | Disable Visual Studio's [default stack frame and uninitialized variable checks][2] on debug builds. |
 | OmitDefaultLibrary    | Omit the specification of a runtime library in object files.        |
