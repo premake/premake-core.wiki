@@ -61,6 +61,10 @@ Once the testing module is enabled, `cd` to your module folder and run the comma
     lucky_numbers.aFailingTest: ...e/Premake/Modules/lucky/tests/test_lucky_numbers.lua:4: expected 2 but was 3
     0 tests passed, 1 failed in 0.00 seconds
 
+If developing new tests for premake itself, it is often beneficial to run smaller subsets of tests with the command-line option --test-only:
+
+    $ premake5 --test-only=lucky_numbers test
+
 ## Passing a test
 
 To complete the example, let's replace our failing test with one which actually calls our module.
