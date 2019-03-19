@@ -1,11 +1,25 @@
-term.getTextColor - This document was generated, contribute by properly documenting this API.
+Retrieves the current color setting of text printed to the console
 
 ```lua
 term.getTextColor()
 ```
 
 ### Parameters ###
+None
 
+### Return Value ###
+The current color setting. One of the color values listed in [term.setTextColor](term.setTextColor)
+
+### Example ###
+``` lua
+local currentColor = term.getTextColor()
+print("Current color setting is: " .. currentColor)
+```
+
+### See Also ###
+* [term.setTextColor](term.setTextColor)
+* [term.pushColor](term.pushColor)
+* [term.popColor](term.popColor)
 
 ### Availability ###
 
