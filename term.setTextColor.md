@@ -6,6 +6,7 @@ term.setTextColor(color)
 
 ### Parameters ###
 `color` - One of:
+  * `nil` (default color)
   * term.black
   * term.blue
   * term.green
