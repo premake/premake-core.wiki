@@ -1,4 +1,5 @@
-term.pushColor - This document was generated, contribute by properly documenting this API.
+Saves the current text color state and changes the color of future text printed to the console.  
+Use [term.popColor](../term.popColor) to restore the previous color setting.
 
 ```lua
 term.pushColor(color)
@@ -6,7 +7,13 @@ term.pushColor(color)
 
 ### Parameters ###
 
-* `color` - needs documentation.
+* `color` - See the listing in [term.setTextColor](../term.setTextColor)
+
+### See Also ###
+[term.popColor](../term.popColor)  
+[term.getTextColor](../term.getTextColor)  
+[term.setTextColor](../term.setTextColor)  
+
 
 ### Availability ###
 
