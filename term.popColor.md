@@ -1,11 +1,25 @@
-term.popColor - This document was generated, contribute by properly documenting this API.
+Returns the current console color setting and restores the previously saved color setting saved by the last call of [term.pushColor](term.pushColor)
 
-```lua
+``` lua
 term.popColor()
 ```
 
 ### Parameters ###
+None
 
+### Return Value ###
+The current console color setting. One of the color values listed in [term.setTextColor](term.setTextColor)
+
+### Example ###
+``` lua
+local currentColor = term.popColor()
+print("Last color setting was: " .. currentColor)
+```
+
+### See Also ###
+* [term.pushColor](term.pushColor)
+* [term.getTextColor](term.getTextColor)
+* [term.setTextColor](term.setTextColor)
 
 ### Availability ###
 
