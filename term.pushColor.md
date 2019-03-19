@@ -1,13 +1,19 @@
 Saves the current text color state and changes the color of future text printed to the console.  
 Use [term.popColor](term.popColor) to restore the previous color setting.
 
-```lua
+``` lua
 term.pushColor(color)
 ```
 
 ### Parameters ###
-
 * `color` - See the listing in [term.setTextColor](term.setTextColor)
+
+### Example ###
+``` lua
+-- set text to green
+term.pushColor(term.green)
+print("Hello World")
+```
 
 ### See Also ###
 * [term.popColor](term.popColor)
