@@ -1,11 +1,41 @@
-term.setTextColor - This document was generated, contribute by properly documenting this API.
+Changes the color of future text printed to the console
 
 ```lua
-term.setTextColor()
+term.setTextColor(color)
 ```
 
 ### Parameters ###
+`color` - One of:
+  * term.black
+  * term.blue
+  * term.green
+  * term.cyan
+  * term.red
+  * term.purple
+  * term.brown
+  * term.lightGray
+  * term.gray
+  * term.lightBlue
+  * term.lightGreen
+  * term.lightCyan
+  * term.lightRed
+  * term.magenta
+  * term.yellow
+  * term.white
 
+### Examples ###
+
+Print text in green
+
+```lua
+term.setTextColor(term.green)
+print("Hello World")
+```
+
+### See Also ###
+[term.getTextColor](../term.getTextColor)  
+[term.pushColor](../term.pushColor)  
+[term.popColor](../term.popColor)  
 
 ### Availability ###
 
