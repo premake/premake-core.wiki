@@ -10,9 +10,9 @@ term.pushColor(color)
 * `color` - See the listing in [term.setTextColor](term.setTextColor)
 
 ### See Also ###
-[term.popColor](term.popColor)  
-[term.getTextColor](term.getTextColor)  
-[term.setTextColor](term.setTextColor)  
+* [term.popColor](term.popColor)
+* [term.getTextColor](term.getTextColor)
+* [term.setTextColor](term.setTextColor)
 
 
 ### Availability ###
