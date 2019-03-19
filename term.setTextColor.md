@@ -23,6 +23,11 @@ term.setTextColor(color)
   * term.yellow
   * term.white
 
+For specific purposes the following can be used/overridden:
+  * term.warningColor
+  * term.errorColor
+  * term.infoColor
+
 ### Examples ###
 
 Print text in green
