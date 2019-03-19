@@ -33,9 +33,9 @@ print("Hello World")
 ```
 
 ### See Also ###
-[term.getTextColor](../term.getTextColor)  
-[term.pushColor](../term.pushColor)  
-[term.popColor](../term.popColor)  
+[term.getTextColor](term.getTextColor)  
+[term.pushColor](term.pushColor)  
+[term.popColor](term.popColor)  
 
 ### Availability ###
 
