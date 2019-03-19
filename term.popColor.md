@@ -8,7 +8,8 @@ term.popColor()
 None
 
 ### Return Value ###
-The current console color setting. One of the color values listed in [term.setTextColor](term.setTextColor)
+* `nil` if the color stack is empty.  
+* The current color setting. One of the color values listed in [term.setTextColor](term.setTextColor)
 
 ### Example ###
 ``` lua
