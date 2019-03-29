@@ -1,4 +1,4 @@
-Replaces some function calls with intrinsic or otherwise special forms of the function that help your application run faster. However, there can be a cost.
+Replaces some function calls with intrinsic or otherwise special forms of the function that help your application run faster.
 
 [Visual Studio 2017's Description of Intrinsics](https://docs.microsoft.com/en-us/cpp/build/reference/oi-generate-intrinsic-functions?view=vs-2017)
 
