@@ -51,7 +51,7 @@ While getting used to Git there are several guides... You can also ask questions
 
 ## Coding Standards ##
 
-* The Lua standard for names is all lowercase, all one word: **dosomethingcool**. If you are creating a new project scripting API, or a function that will be visible to the project scripts, try to use this convention. Everywhere else, I'm switching to the much more readable pascal case: **doSomethingCool**; use this for symbols that will only be visible internally or to add-ons.
+* The Lua standard for names is all lowercase, all one word: **dosomethingcool**. If you are creating a new project scripting API, or a function that will be visible to the project scripts, try to use this convention. Everywhere else, switch to the much more readable camel case: **doSomethingCool**; use this for symbols that will only be visible internally or to add-ons.
 
 * Use tabs for indentation, not spaces.
 
