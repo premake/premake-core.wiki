@@ -1,4 +1,4 @@
-Turn on/off debug symbol table generation.
+Turn on/off export symbol table generation.
 
 ```lua
 visibility "switch"
