@@ -5,7 +5,7 @@ These modules are shipped as part of Premake, and may be used out of the box wit
 * [Android](https://github.com/premake/premake-core/tree/master/modules/android) : Android support
 * [CodeLite](https://github.com/premake/premake-core/tree/master/modules/codelite) : [CodeLite](http://www.codelite.org) support
 * [D](https://github.com/premake/premake-core/tree/master/modules/d) : [D](http://dlang.org) programming language support
-* [gmake](https://github.com/premake/premake-core/tree/master/modules/gmake) : Makefile generator (outdated and broken, use gmake2 instead)
+* [gmake](https://github.com/premake/premake-core/tree/master/modules/gmake) : Makefile generator (deprecated by gmake2)
 * [gmake2](https://github.com/premake/premake-core/tree/master/modules/gmake2) : Makefile generator
 * [Raw](https://github.com/premake/premake-core/tree/master/modules/raw) : Generate raw representation of Premake structures
 * [Visual Studio](https://github.com/premake/premake-core/tree/master/modules/vstudio) : Visual Studio (2005 - 2019) support
