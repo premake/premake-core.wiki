@@ -26,7 +26,7 @@ Premake defines the following list of actions out of the box; projects may also 
 | vs2010      | Generate Visual Studio 2010 project files         |
 | vs2008      | Generate Visual Studio 2008 project files         |
 | vs2005      | Generate Visual Studio 2005 project files         |
-| gmake       | Generate GNU Makefiles (This generator is old and does not work properly with [MinGW][2], use gmake2 instead) |
+| gmake       | Generate GNU Makefiles (This generator is deprecated by gmake2) |
 | gmake2      | Generate GNU Makefiles (including [Cygwin][1] and [MinGW][2]) |
 | xcode4      | XCode projects (built-in [extension](https://github.com/premake/premake-core/tree/master/modules/xcode)) |
 | codelite    | CodeLite projects (built-in [extension](https://github.com/premake/premake-core/tree/master/modules/codelite)) |
