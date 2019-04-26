@@ -4,7 +4,7 @@ Specifies the target operating system.
 system ("value")
 ```
 
-If no system is specified, Premake will identify and target the current operating system. This can be overridden with the `--os` command line argument, providing one the system identifiers below.
+If no system is specified, Premake will identify and target the current operating system. This can be overridden with the `--os` command line argument, providing one of the system identifiers below.
 
 ### Parameters ###
 
