@@ -1,11 +1,18 @@
-os.target - This document was generated, contribute by properly documenting this API.
+Returns the name of the operating system currently being targeted.  
+See [system](system) for a complete list of OS identifiers.
 
-```lua
-os.target()
+The targeted OS may be overridden on the command line with the `--os` option.
+```
+$ premake5 --os=macosx xcode4
 ```
 
-### Parameters ###
+### Examples ###
+```lua
+print("Target os: " .. os.target())
+```
 
+### See Also ###
+[system](system)
 
 ### Availability ###
 
