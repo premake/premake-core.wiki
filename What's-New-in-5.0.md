@@ -6,7 +6,7 @@
 ## Flags and Actions ##
 
 * --interactive (open an interactive command prompt)
-* vs2012, vs2013, vs2015 (Visual Studio 2012, 2013, 2015)
+* vs2012, vs2013, vs2015, vs2019 (Visual Studio 2012, 2013, 2015, 2019)
 
 ## Major Features ##
 
