@@ -22,6 +22,7 @@ These add-on modules are available from other developers; follow the links for m
 * [Eclipse](https://github.com/premake/premake-eclipse) : [Eclipse](http://www.eclipse.org) support
 * [NetBeans](https://github.com/TurkeyMan/premake-netbeans) : [NetBeans](https://netbeans.org) support
 * [SlickEdit](https://github.com/TurkeyMan/premake-slickedit) : [SlickEdit](http://www.slickedit.com) support
+* [qmake](https://github.com/Gaztin/premake-qmake) : [QtCreator](https://doc.qt.io/qtcreator/creator-overview.html) and [qmake](http://doc.qt.io/qt-5/qmake-manual.html) support
 
 ### Platform Modules ###
 
@@ -52,5 +53,4 @@ These add-on modules are available from other developers; follow the links for m
 ### Library Modules ###
 
 * [Qt](https://github.com/dcourtois/premake-qt) : [Qt](https://www.qt.io) support
-* [qmake](https://github.com/Gaztin/premake-qmake) : Generator for Qt's build tool [qmake](http://doc.qt.io/qt-5/qmake-manual.html)
 * [WIX](https://github.com/mikisch81/premake-wix) : Premake extension to support [WIX](http://wixtoolset.org/) project files on Visual Studio
