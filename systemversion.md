@@ -23,7 +23,7 @@ workspace "MyWorkspace"
    configurations { "Debug", "Release" }
    platforms { "Windows" }
 
-   filter "platforms:Windows"
+   filter "system:Windows"
       systemversion "10.0.10240.0" -- To specify the version of the sdk you want
 ```
 
