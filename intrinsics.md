@@ -23,6 +23,6 @@ Premake 5.0.0 alpha 12 or later.
 ### Examples ###
 
 ```lua
-intrinsics "value"
+intrinsics "On"
 ```
 
