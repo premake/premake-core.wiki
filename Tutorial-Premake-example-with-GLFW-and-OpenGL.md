@@ -213,7 +213,7 @@ workspace "Hello Premake"
 	-- We now only set settings for the Debug configuration
 	filter { "configurations:Debug" }
 		-- We want debug symbols in our debug config
-		flags { "Symbols" }
+		symbols "On"
 	
 	-- We now only set settings for Release
 	filter { "configurations:Release" }
