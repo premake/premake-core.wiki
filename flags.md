@@ -55,8 +55,8 @@ Unless otherwise noted, Premake 5.0 or later.
 ### Examples ###
 
 ```lua
--- Perform a static link against the standard runtime libraries
-flags { "StaticRuntime" }
+-- Enable link-time (i.e. whole program) optimizations.
+flags { "LinkTimeOptimization" }
 
 ```
 
