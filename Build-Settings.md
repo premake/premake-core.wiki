@@ -13,4 +13,4 @@ If you think something should be possible and you can't figure out how to do it,
 | Enable debugging information                    | [flags](flags)                                           |
 | Optimize for size or speed                      | [optimize](optimize)                                     |
 | Add arbitrary build flags                       | [buildoptions](buildoptions), [linkoptions](linkoptions) |
-| Set the name of location of compiled targets    | [targetname](targetname), [targetdir](targetdir)         |
+| Set the name or location of compiled targets    | [targetname](targetname), [targetdir](targetdir)         |
