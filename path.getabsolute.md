@@ -1,4 +1,4 @@
-Converts a relative path an absolute path.
+Converts a relative path to an absolute path.
 
 ```lua
 p = path.getabsolute("path", "relativeTo")
