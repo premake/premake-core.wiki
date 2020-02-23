@@ -60,11 +60,11 @@ platforms { "Win32", "Win64", "Xbox360" }
 
 filter { "platforms:Win32" }
     system "Windows"
-    architecture "x32"
+    architecture "x86"
 
 filter { "platforms:Win64" }
     system "Windows"
-    architecture "x64"
+    architecture "x86_64"
 
 filter { "platforms:Xbox360" }
     system "Xbox360"
