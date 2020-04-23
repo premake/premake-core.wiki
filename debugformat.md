@@ -14,6 +14,8 @@ debugformat "format"
 
 More values may be added by [add-on modules](Modules).
 
+**Note for Visual Studio Users:** Use [editAndContinue](https://github.com/premake/premake-core/wiki/editAndContinue) to control the `/Zi` and `/ZI` switches; see [this discussion](https://github.com/premake/premake-core/issues/1425) for more information.
+
 ### Applies To ###
 
 Project configurations.
@@ -21,3 +23,8 @@ Project configurations.
 ### Availability ###
 
 Premake 5.0 or later.
+
+### See Also ###
+
+- [editAndContinue](https://github.com/premake/premake-core/wiki/editAndContinue)
+
