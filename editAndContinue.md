@@ -1,7 +1,7 @@
 Turns the edit-and-continue features of a toolset or platform on and off.
 
 ```lua
-editandcontinue "value"
+editAndContinue "value"
 ```
 
 If no value is set for a configuration, the toolset's default setting (usually "On") will be used.
@@ -22,5 +22,9 @@ Premake 5.0 or later.
 
 ```lua
 -- Turn off edit and continue
-editandcontinue "Off"
+editAndContinue "Off"
 ```
+
+### See Also ###
+
+- [debugformat](https://github.com/premake/premake-core/wiki/debugformat)
