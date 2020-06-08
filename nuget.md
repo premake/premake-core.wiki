@@ -6,7 +6,7 @@ nuget { "references" }
 
 ### Parameters ###
 
-`references` is a list of NuGet package names and versions, where the version is separated from the name with a semicolon.
+`references` is a list of NuGet package names and versions, where the version is separated from the name with a colon.
 
 ### Applies To ###
 
