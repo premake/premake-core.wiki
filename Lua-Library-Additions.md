@@ -82,6 +82,7 @@
 * [os.outputof](os.outputof)
 * [os.pathsearch](os.pathsearch)
 * [os.realpath](os.realpath)
+* [os.remove](os.remove)
 * [os.rmdir](os.rmdir)
 * [os.stat](os.stat)
 * [os.target](os.target)
