@@ -8,7 +8,7 @@ kind ("kind")
 
 `kind` is one of the following string identifiers:
 
-|             |                                                         |
+| Value       | Description                                             |
 |-------------|---------------------------------------------------------|
 | ConsoleApp  | A console or command-line application.                  |
 | WindowedApp | An application which runs in a desktop window. This distinction does not apply on Linux, but is important on Windows and Mac OS X. |
@@ -17,7 +17,7 @@ kind ("kind")
 | Makefile    | A special configuration type which calls out to one or more external commands. The actual type of binary created is unspecified. See [Makefile Projects](Makefile-Projects) for more information. |
 | Utility     | A configuration which contains only custom build rules. |
 | None        | A configuration which is not included in the build. Useful for projects containing only web pages, header files, or support documentation. |
-| AndroidProj   | A configuration type to create .androidproj files, which build the apk in an Android application under Visual Studio |
+| Packaging   | A configuration type to create .androidproj files, which build the apk in an Android application under Visual Studio. _Note, this was previously `AndroidProj`._ |
 
 
 ### Applies To ###
