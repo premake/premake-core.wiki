@@ -92,16 +92,20 @@ Command tokens are replaced with an appropriate command for the target platform.
 
 The available tokens, and their replacements:
 
-| Token    | DOS                                         | Posix           |
-|----------|---------------------------------------------|-----------------|
-| {CHDIR}  | chdir {args}                                | cd {args}       |
+| Token      | DOS                                         | Posix           |
+|------------|---------------------------------------------|-----------------|
+| {CHDIR}    | chdir {args}                                | cd {args}       |
+| {COPYFILE} | copy /B /Y {args}                           | cp -f {args}    |
+| {COPYDIR}  | xcopy /Q /E /Y /I {args}                    | cp -rf {args}   |
+| {DELETE}   | del {args}                                  | rm -rf {args}   |
+| {ECHO}     | echo {args}                                 | echo {args}     |
+| {MKDIR}    | mkdir {args}                                | mkdir -p {args} |
+| {MOVE}     | move /Y {args}                              | mv -f {args}    |
+| {RMDIR}    | rmdir /S /Q {args}                          | rm -rf {args}   |
+| {TOUCH}    | type nul >> {arg} && copy /b {arg}+,, {arg} | touch {args}    |
+
+Note that this token exists but is deprecated in favor of {COPYDIR} and {COPYFILE}
 | {COPY}   | xcopy /Q /E /Y /I {args}                    | cp -rf {args}   |
-| {DELETE} | del {args}                                  | rm -rf {args}   |
-| {ECHO}   | echo {args}                                 | echo {args}     |
-| {MKDIR}  | mkdir {args}                                | mkdir -p {args} |
-| {MOVE}   | move /Y {args}                              | mv -f {args}    |
-| {RMDIR}  | rmdir /S /Q {args}                          | rm -rf {args}   |
-| {TOUCH}  | type nul >> {arg} && copy /b {arg}+,, {arg} | touch {args}    |
 
 ## Tokens and Filters ##
 Tokens are not expanded in filters. See [issue 1306](https://github.com/premake/premake-core/issues/1036#issuecomment-379685035) for some illustrative examples. 
