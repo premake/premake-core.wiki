@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 Returns the current console color setting and restores the previously saved color setting saved by the last call of [term.pushColor](term.pushColor)
 
 ``` lua
@@ -8,7 +14,7 @@ term.popColor()
 None
 
 ### Return Value ###
-* `nil` if the color stack is empty.  
+* `nil` if the color stack is empty.
 * The current color setting. One of the color values listed in [term.setTextColor](term.setTextColor)
 
 ### Example ###

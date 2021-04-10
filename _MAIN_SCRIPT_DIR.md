@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 The **_MAIN_SCRIPT_DIR** global variable stores the full path to the directory which contains the main project script. This will be the value passed to the **--file** command line argument, or the location of the initial premake5.lua script if no --file argument was specified.
 
 ### Availability ###

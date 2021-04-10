@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 A Premake module is simply a Lua script that follows a few extra conventions:
 
 * the name of the script file is the name of the module

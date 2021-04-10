@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 Replace all instances of `value` with `replacement` in an array. Array elements are modified in place.
 
 ```lua

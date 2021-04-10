@@ -1,8 +1,14 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 If you have not made any local changes to your fork of Premake, the easiest thing to do is to simply create a new clone from [the premake-core repository on GitHub](https://github.com/premake/premake-core) and carry on as before.
 
 If you do have local changes, you can fork the new premake-core repository here on GitHub to a local repository, add your existing Mercurial repository as a remote, and then pull all of the local changes from there. The result will be a mirror of your Mercurial fork on git.
 
-The steps below assume you want to host your fork on GitHub for convenience, but you can follow the same procedure to migrate to a BitBucket hosted git repository as well. 
+The steps below assume you want to host your fork on GitHub for convenience, but you can follow the same procedure to migrate to a BitBucket hosted git repository as well.
 
 
 1. Create a GitHub account if you don't have one already.

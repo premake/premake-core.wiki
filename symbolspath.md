@@ -1,5 +1,11 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 Specify the target location of the debug symbols.
-For the Visual Studio action, this allows you to specify the location and name of the .pdb output. 
+For the Visual Studio action, this allows you to specify the location and name of the .pdb output.
 
 ```lua
 symbolspath "filename"

@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 Disables specific compiler warnings.
 
 ```lua
@@ -21,7 +27,7 @@ Premake 5.0 or later.
 Xcode project generation does not yet support `disablewarnings`. As a workaround, you can use [[xcodebuildsettings]] like this:
 
 ```lua
-xcodebuildsettings { 
+xcodebuildsettings {
     WARNING_CFLAGS = "-Wall -Wextra " ..
         "-Wno-missing-field-initializers " ..
         "-Wno-unknown-pragmas " ..

@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 Converts the contents of a table to a formatted string.
 
 ```lua
@@ -6,7 +12,7 @@ table.tostring(tbl, recurse)
 
 ### Parameters ###
 
-- `tbl` is the table to be formatted. 
+- `tbl` is the table to be formatted.
 - *recurse* is an optional integer indicating the depth of recursion
 
 ### Return Value ###

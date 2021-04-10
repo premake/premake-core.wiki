@@ -1,4 +1,10 @@
-Saves the current text color state and changes the color of future text printed to the console.  
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
+Saves the current text color state and changes the color of future text printed to the console.
 Use [term.popColor](term.popColor) to restore the previous color setting.
 
 ``` lua

@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 Returns an array of strings, each of which is a substring formed by splitting on the provided pattern.
 
 ```lua
@@ -23,7 +29,7 @@ e = "a\nmulti\nline\nstring\n"
 2	multi
 3	line
 4	string
-5	
+5
 ```
 
 

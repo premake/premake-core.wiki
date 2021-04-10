@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 Changes the color of future text printed to the console
 
 ```lua
@@ -39,9 +45,9 @@ print("Hello World")
 ```
 
 ### See Also ###
-* [term.getTextColor](term.getTextColor)  
-* [term.pushColor](term.pushColor)  
-* [term.popColor](term.popColor)  
+* [term.getTextColor](term.getTextColor)
+* [term.pushColor](term.pushColor)
+* [term.popColor](term.popColor)
 
 ### Availability ###
 

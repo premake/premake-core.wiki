@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 The end is in sight for a 5.0 release!
 
 Feel free to raise questions and comments about this roadmap [over on the Developer Forums](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!forum/premake-development). And we are always looking for help—if you can tackle any of these steps, let us know!
@@ -5,7 +11,7 @@ Feel free to raise questions and comments about this roadmap [over on the Develo
 
 ## Split Off Premake 4.x ##
 
-I am (currently, at least) very short on time which is making it next to impossible to manage both of these versions. If you have any interest in the maintenance of the 4.x branch, please [let me know](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!forum/premake-development). 
+I am (currently, at least) very short on time which is making it next to impossible to manage both of these versions. If you have any interest in the maintenance of the 4.x branch, please [let me know](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!forum/premake-development).
 
 
 ## Get Off Industrious One ##

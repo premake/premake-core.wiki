@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 **Makefile projects are a new feature coming in Premake 5.0,** and still incomplete. Give it a try, and post your feedback to [the Developer Forums](https://groups.google.com/forum/#!forum/premake-development).
 
 Makefile projects give you the ability to completely specify the build and clean commands for a project, and are useful when you would like to shell out to an existing Makefile or other command line process.

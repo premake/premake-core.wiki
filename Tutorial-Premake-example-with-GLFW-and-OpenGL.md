@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 # Tutorial: Premake example with GLFW and OpenGL
 This tutorial will show you how to create a simple Premake5 workspace, with a **static library project**, a **windowed app** (created with [GLFW](http://www.glfw.org/)) and a **unit test project** (written with [Catch](https://github.com/philsquared/Catch)).
 
@@ -27,17 +33,17 @@ Hello Premake/
 ## Getting the required files
 First and foremost, you should follow [this tutorial on how to get premake5](https://github.com/premake/premake-core/wiki/Getting-Premake).
 
- Secondly, you will need to download GLFW and Catch. 
-* You can get precompiled binaries for GLFW or build instructions [here](http://www.glfw.org/download.html). 
-    
+ Secondly, you will need to download GLFW and Catch.
+* You can get precompiled binaries for GLFW or build instructions [here](http://www.glfw.org/download.html).
+
     For GLFW, we are only interested in the Include/ and Lib/ folders. This tutorial was written for 64 bit systems, so you should get the 64 bit binaries, but you can also get the 32 bit ones if you are on a 32 bit system. Remember to change the **architecture** setting a bit further in this tutorial.
-     * For Linux: If you don't see a Lib/ folder, then you will have to build GLFW (follow the link above for instructions). 
-     * For Windows: If you see something like lib-vc\*/, then you just have to choose the right file for your version of Visual Studio / MinGW (for example, rename lib-vc2015 to lib if you have Visual Studio 2015). 
+     * For Linux: If you don't see a Lib/ folder, then you will have to build GLFW (follow the link above for instructions).
+     * For Windows: If you see something like lib-vc\*/, then you just have to choose the right file for your version of Visual Studio / MinGW (for example, rename lib-vc2015 to lib if you have Visual Studio 2015).
 
     Put the **Include/** and **Lib/** folder in **Libraries/GLFW/**.
 
 * Catch is a header only library, you can get the latest file [here](https://github.com/philsquared/Catch).
-    
+
     For Catch, just save the Catch.hpp file to **Libraries/Catch/Include/Catch.hpp**.
 
 
@@ -61,7 +67,7 @@ These files should be in Projects/ExampleLib/
 struct GLFWwindow;
 
 namespace ExLib
-{	
+{
 	class Window
 	{
 	public:
@@ -75,7 +81,7 @@ namespace ExLib
 		void swapBuffers() const noexcept;
 
 		std::pair<int, int> getWindowSize() const noexcept;
-		
+
 	private:
 		GLFWwindow* wnd;
 	};
@@ -98,7 +104,7 @@ namespace ExLib
 		wnd = glfwCreateWindow(width, height, title.c_str(), nullptr, nullptr);
 		glfwMakeContextCurrent(wnd);
 	}
-	
+
 	Window::~Window()
 	{
 		glfwDestroyWindow(wnd);
@@ -149,7 +155,7 @@ int main()
 	while (!window.shouldClose())
 	{
 		window.pollEvents();
-		
+
 		// Please note: this is old, OpenGL 1.1 code. It's here for simplicity.
 		glBegin(GL_TRIANGLES);
 			glVertex2f(-0.5f, -0.5f);
@@ -196,33 +202,33 @@ We first set some global settings that all our projects will use. We do this aft
 workspace "Hello Premake"
 	-- We set the location of the files Premake will generate
 	location "Generated"
-	
+
 	-- We indicate that all the projects are C++ only
 	language "C++"
-	
+
 	-- We will compile for x86_64. You can change this to x86 for 32 bit builds.
 	architecture "x86_64"
-	
+
 	-- Configurations are often used to store some compiler / linker settings together.
     -- The Debug configuration will be used by us while debugging.
     -- The optimized Release configuration will be used when shipping the app.
 	configurations { "Debug", "Release" }
-	
+
 	-- We use filters to set options, a new feature of Premake5.
-	
+
 	-- We now only set settings for the Debug configuration
 	filter { "configurations:Debug" }
 		-- We want debug symbols in our debug config
 		symbols "On"
-	
+
 	-- We now only set settings for Release
 	filter { "configurations:Release" }
 		-- Release should be optimized
 		optimize "On"
-	
+
 	-- Reset the filter for other settings
 	filter { }
-	
+
 	-- Here we use some "tokens" (the things between %{ ... }). They will be replaced by Premake
 	-- automatically when configuring the projects.
 	-- * %{prj.name} will be replaced by "ExampleLib" / "App" / "UnitTests"
@@ -238,12 +244,12 @@ workspace "Hello Premake"
 -- This function includes GLFW's header files
 function includeGLFW()
 	includedirs "Libraries/GLFW/Include"
-end	
+end
 
 -- This function links statically against GLFW
 function linkGLFW()
 	libdirs "Libraries/GLFW/Lib"
-	
+
 	-- Our static lib should not link against GLFW
 	filter "kind:not StaticLib"
 		links "glfw3"
@@ -257,13 +263,13 @@ end
 project "ExampleLib"
 	-- kind is used to indicate the type of this project.
 	kind "StaticLib"
-	
+
 	-- We specify where the source files are.
 	-- It would be better to separate header files in a folder and sources
 	-- in another, but for our simple project we will put everything in the same place.
 	-- Note: ** means recurse in subdirectories, so it will get all the files in ExampleLib/
 	files "Projects/ExampleLib/**"
-	
+
 	-- We need GLFW, so we include it
 	includeGLFW()
 ```
@@ -272,11 +278,11 @@ project "ExampleLib"
 function useExampleLib()
 	-- The library's public headers
 	includedirs "Projects/ExampleLib"
-	
+
 	-- We link against a library that's in the same workspace, so we can just
 	-- use the project name - premake is really smart and will handle everything for us.
 	links "ExampleLib"
-	
+
 	-- Users of ExampleLib need to link GLFW
 	linkGLFW()
 end
@@ -290,14 +296,14 @@ project "App"
 
 	-- We also need the headers
 	includedirs "Projects/ExampleLib"
-	
+
 	useExampleLib()
-	
+
 	-- Now we need to add the OpenGL system libraries
-	
+
 	filter { "system:windows" }
 		links { "OpenGL32" }
-		
+
 	filter { "system:not windows" }
 		links { "GL" }
 ```
@@ -307,7 +313,7 @@ project "App"
 function includeCatch()
 	-- Catch is header-only, we need just the Catch.hpp header
 	includedirs "Libraries/Catch/Include"
-	
+
 	-- We can also configure Catch through defines
 	defines "CATCH_CPP11_OR_GREATER"
 end
@@ -315,9 +321,9 @@ end
 project "UnitTests"
 	-- Catch prints information to the console
 	kind "ConsoleApp"
-	
+
 	files "Projects/UnitTests/**"
-	
+
 	includeCatch()
 	useExampleLib()
 ```

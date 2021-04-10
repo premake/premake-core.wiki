@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 When developing something as complex as a new exporter, it is a good idea to build it as a [module](Developing-Modules). Doing so helps organize the code, provides [a way to automate testing](Adding-Unit-Tests), and makes it easy to [share your code with others](Sharing-Your-Module).
 
 So let's start by setting up a module containing a really simple action. Create a new file named `lua.lua` and place it into a folder named `lua`. Place this `lua` folder [somewhere Premake can find it](Locating-Scripts).

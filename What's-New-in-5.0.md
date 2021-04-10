@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 ## Name Changes ##
 
 * The executable is now named **premake5**
@@ -137,7 +143,7 @@
 ## Deprecated Values and Functions ##
 
 * [buildrule](buildrule)
-* [flags](flags): 
+* [flags](flags):
 	* Component
 	* EnableSSE, EnableSSE2: use [vectorextensions](vectorextensions) instead
 	* ExtraWarnings, NoWarnings: use [warnings](warnings) instead

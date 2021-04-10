@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 Premake's filter system allows you target build settings to the exact configurations in which you want them to appear. You can filter by specific build configurations or platforms, operating system, target actions, [and more](filter).
 
 Here is an example which sets a preprocessor symbol named "DEBUG" in a workspace's "Debug" build configuration, and "NDEBUG" in the Release configuration.
@@ -28,7 +34,7 @@ filter "configurations:Release"
   defines { "NDEBUG" }
   optimize "On"
 
--- This is a sneaky bug (assuming you always want to link against these lib files). 
+-- This is a sneaky bug (assuming you always want to link against these lib files).
 -- Because the last filter set was Release. These libraries will only be linked for release.
 -- To fix this place this after the "Deactivate" filter call below. Or before any filter calls.
 links { "png", "zlib" }

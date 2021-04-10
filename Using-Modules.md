@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 **(Modules are a new feature in Premake 5.0, and also very much a work-in-progress. Please be patient with the module authors while we work through the growing pains. Questions and suggestions are welcomed over on the [Premake Developer Forums](https://groups.google.com/forum/#!forum/premake-development))**
 
 Premake can be extended through the use of third-party modules. Modules can add support for new toolsets, languages, and frameworks as well as entirely new features. We keep [a community-maintained list of modules here on the wiki](Modules).

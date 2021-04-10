@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 Tokens provide the ability to substitute computed values into a configuration setting. Using tokens, you can specify a single value that automatically adjusts itself to different platforms and configurations.
 
 Tokens come in two varieties: *value tokens*, and *command tokens*.
@@ -108,4 +114,4 @@ Note that this token exists but is deprecated in favor of {COPYDIR} and {COPYFIL
 | {COPY}   | xcopy /Q /E /Y /I {args}                    | cp -rf {args}   |
 
 ## Tokens and Filters ##
-Tokens are not expanded in filters. See [issue 1306](https://github.com/premake/premake-core/issues/1036#issuecomment-379685035) for some illustrative examples. 
+Tokens are not expanded in filters. See [issue 1306](https://github.com/premake/premake-core/issues/1036#issuecomment-379685035) for some illustrative examples.

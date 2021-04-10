@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 Premake's extensibility is built around two coding conventions: *overrides*, a formalized way of replacing one function with another, and *call arrays*, a way of sequencing a series of steps at runtime.
 
 ### Your First Customization ###
@@ -50,13 +56,13 @@ Expanding that out, we can deduce that the fully-qualified name of the function 
 
 Now that we've identified the function that emits the markup we wish to change, we can override it using Premake's aptly named `override()` function.
 
-Note that actions don't get pulled in until they are actually used so you will need to require it in order to access it 
+Note that actions don't get pulled in until they are actually used so you will need to require it in order to access it
 
 ```lua
 require('vstudio')
 ```
 
-Then (and only then) you can go ahead and call the override function ! 
+Then (and only then) you can go ahead and call the override function !
 
 ```lua
 premake.override(premake.vstudio.vc2010, "project", function(base, prj)

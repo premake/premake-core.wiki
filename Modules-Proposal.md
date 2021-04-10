@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 *I am just getting started with this! I am building out my first module, and will continue to update this guide as I go.*
 
 After some good feedback from the initial extension proposal, I'm making some changes to the approach. Everything in the [Extending Premake][1] is still valid; now I'm going to integrate it with Lua's own modules and set some conventions about how to create, use, and share them.
@@ -72,7 +78,7 @@ Spinning the exporters out to their own modules in this way opens the door for a
 * How do people find modules?
 	* Could request inclusion in premake-ext (rename to "Premake Modules") GitHub organisation?
 	* Keep a wiki page somewhere?
-	
+
 * How to manage releases and track dependencies between modules?
 	* How to tracking compatibility between core and modules?
 	* How to manage tags and versions across modules?

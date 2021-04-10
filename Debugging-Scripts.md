@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 ## ZeroBrane Studio ##
 
 Since Premake's update to 5.3, the only debugger that seems to be able to debug premake is the free ZeroBrane Studio IDE.
@@ -31,19 +37,19 @@ Hit F5, and you're good to go. You can add files in the "project explorer", but 
 
 ### Visual Studio ###
 
-Install babelua extension from here 
+Install babelua extension from here
 https://babelua.codeplex.com/
 
 Go to the lua menu ..create a new project just like in decoda ...
 This project will appear in your solution.
-Set it as the default one and run it 
+Set it as the default one and run it
 
-Of course this will not work with embedded scripts. 
-So you will need to pass the /scripts paramaters 
+Of course this will not work with embedded scripts.
+So you will need to pass the /scripts paramaters
 
-Note that after using the plugin i noticed some issues 
-- visual studio tends to stall a lot when loading a project 
-- i had some issues with another extension that i had installed ... a custom highlighter  
+Note that after using the plugin i noticed some issues
+- visual studio tends to stall a lot when loading a project
+- i had some issues with another extension that i had installed ... a custom highlighter
 
 ## Other Options ##
 

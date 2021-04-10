@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 Immediately after startup, Premake will look for and run a *system script*. It does this before handling actions and other arguments, and before loading the project script, if present. The system script is a great place for adding [modules](Using-Modules) and other support code that you wish to include in all of your Premake-enabled projects.
 
 By default, this file is named **premake-system.lua** or **premake5-system.lua**, and should be located [somewhere on Premake's search paths](Locating-Scripts).

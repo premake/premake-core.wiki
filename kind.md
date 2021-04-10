@@ -1,3 +1,9 @@
+***
+:warning: **We have a new website!
+[Visit now for the most update to date documentation](https://premake.github.io).**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This wiki is no longer being maintained.
+***
+
 Sets the kind of binary object being created by the project or configuration, such as a console or windowed application, or a shared or static library.
 
 ```lua
@@ -26,7 +32,7 @@ Project configurations.
 
 ### Availability ###
 
-The **Makefile**,  and **None** kinds are only available in Premake 5.0 and later, and are currently only supported for Visual Studio. 
+The **Makefile**,  and **None** kinds are only available in Premake 5.0 and later, and are currently only supported for Visual Studio.
 The **Utility** kind is only available for Visual Studio and gmake2, as well as very limited support in gmake.
 
 ### Examples ###
